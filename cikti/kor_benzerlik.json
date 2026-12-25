@@ -1,0 +1,44 @@
+{
+ "claude": {
+  "ortalama": {
+   "ilk100": 2.77,
+   "haritali": 1.48,
+   "haritasiz": 0.57,
+   "benzer": 7.5,
+   "benzemez": 2.75
+  },
+  "guvenilir": true,
+  "sayisal_puanla_bagintisi": 0.025
+ },
+ "codex": {
+  "ortalama": {
+   "ilk100": 3.85,
+   "haritali": 2.48,
+   "haritasiz": 1.02,
+   "benzer": 6.83,
+   "benzemez": 6.75
+  },
+  "guvenilir": true,
+  "sayisal_puanla_bagintisi": 0.03
+ },
+ "iki_goz_bagintisi": 0.842,
+ "ikisinde_de_ust_ceyrek": [
+  "T001",
+  "T005",
+  "T015",
+  "T016",
+  "T021",
+  "T022",
+  "T027",
+  "T034",
+  "T035",
+  "T039",
+  "T047",
+  "T057",
+  "T065",
+  "T072",
+  "T074",
+  "T075",
+  "T093"
+ ]
+}

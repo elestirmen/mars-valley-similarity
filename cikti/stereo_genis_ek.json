@@ -1,0 +1,87 @@
+{
+ "iki_stereo_model": {
+  "kare": 76,
+  "uyusma_stereo_stereo": {
+   "yuzde": 73.1,
+   "aralik": [
+    62.1,
+    82.0
+   ]
+  },
+  "uyusma_MESA_stereo": {
+   "yuzde": 75.7,
+   "aralik": [
+    67.4,
+    82.9
+   ]
+  },
+  "uyusma_farki": {
+   "yuzde": 2.6,
+   "aralik": [
+    -5.9,
+    11.2
+   ]
+  },
+  "on_puandan_buyuk_fark": {
+   "stereo_stereo": [
+    12,
+    76
+   ],
+   "MESA_stereo": [
+    15,
+    152
+   ]
+  }
+ },
+ "vadi_agi_ortancasi": {
+  "yalniz_MESA": {
+   "kare": 81,
+   "MESA_km": 24.0,
+   "stereo_km": 13.9
+  },
+  "ikisi_de": {
+   "kare": 179,
+   "MESA_km": 26.4,
+   "stereo_km": 26.7
+  },
+  "yalniz_stereo": {
+   "kare": 21,
+   "MESA_km": 16.2,
+   "stereo_km": 20.9
+  }
+ },
+ "esigi_gecen_kare_tahmini": {
+  "olculebilen": 1488935,
+  "MESA_36m": 22283,
+  "stereo": 22264
+ },
+ "yatay_oturtma": {
+  "kare": 315,
+  "kayma_m_ortanca_ve_yuzde90": [
+   95.0,
+   350.0
+  ],
+  "yuzey_bagintisi_once_sonra": [
+   0.91,
+   0.95
+  ],
+  "gecme_payi_once": {
+   "yuzde": 59.5,
+   "aralik": [
+    52.7,
+    65.9
+   ],
+   "n": 260,
+   "gecen": 179
+  },
+  "gecme_payi_sonra": {
+   "yuzde": 64.0,
+   "aralik": [
+    57.2,
+    70.3
+   ],
+   "n": 259,
+   "gecen": 186
+  }
+ }
+}

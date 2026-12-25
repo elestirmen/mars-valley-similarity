@@ -1,0 +1,25 @@
+{
+ "zaman": "2026-12-24T00:12:07",
+ "sha256": {
+  "puan_tanimi.md": "90139ea37337dbad08f48f4d68d08a51b9c2002d8a1798929e20d79e04da04f9",
+  "kod/olcum.py": "6b3dc78690604584a4487eade9002f21f2779452f31f0836106851e0a301cc4e",
+  "kod/puan.py": "13702e0d542d57e9adec3ff8bd92a907cdfb3e02221e4524ef0ffe16e67e405e",
+  "kod/kosum.py": "8cdb6d61316e59470a02660f7e2b580faed8f31f0ac0300a191c06ec214001a6",
+  "kod/kraterler.py": "727d6e58fc99c5f7c775ba5810318304df8c4b9b9ff173ead469bef8190973c6",
+  "kod/alanlar.py": "e27b91d9afdf9f3d3d6132dd5001746ac353eaf47b9e5adf6a187e4b2e97a3d5",
+  "kod/alanlar_v3.py": "25d52533d85687ea305b0911edfce19a1448709ab986d5d0b09fc782478c2c4a",
+  "kod/vadi_haritasi.py": "9485e960e5f9a7dd0dd6cf35323fed892af9e7ad8364f21d69ff21cfac0cf68d",
+  "kod/veri.py": "27dc577e73f38ea5fc03d2aad6cc03e5b56fc8d928012b8e7c4b0dcd14261fc8",
+  "kod/12_sinav_v3.py": "c8232d175ed4adc20e4826730eb0aa9c1b30c2959e2de692df9379a851212790",
+  "cikti/puan_parametreleri.json": "2c1e37d4f42a92a76d00fb05c308c28242d804d0180c5fae80442c85445808f4",
+  "cikti/mars_alanlari_v3.json": "d590c9d76332c2c4d252149284c6ae9d05690d4fae48870105dd6728983f16a1"
+ },
+ "degisiklik": [
+  {
+   "zaman": "2026-12-25T21:26:35",
+   "dosya": "puan_tanimi.md",
+   "eski": "3d7b4e3fdbd4918a8dca87cdb4c3f97f170149a93bb24f06c936ec681680b0c0",
+   "neden": "Yayim icin ifade duzeltmesi, butun sinamalardan sonra: calisma surecine ait sozler cikarildi. Kural, sayi ve tarih degismedi."
+  }
+ ]
+}

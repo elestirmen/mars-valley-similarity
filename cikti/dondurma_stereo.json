@@ -1,0 +1,16 @@
+{
+ "tarih": "2026-12-25 00:37",
+ "sha256": {
+  "stereo_tanimi.md": "c3cd97e2cc9be7c18883b89047ecf02c748944cb448751e0ba7ca13ed0e84ecd",
+  "kod/35_stereo_genis.py": "3263fe28d832a9524bf02f55975570f3ff84d2dde4a88bacc7f06b471d36e0fa",
+  "cikti/stereo_genis_ornek.json": "0dffebf78203df3ce892e2e607033fbcfc153c41389ff49c00e88170a96f5812",
+  "kod/olcum.py": "6b3dc78690604584a4487eade9002f21f2779452f31f0836106851e0a301cc4e",
+  "kod/puan.py": "13702e0d542d57e9adec3ff8bd92a907cdfb3e02221e4524ef0ffe16e67e405e",
+  "kod/puan_k.py": "99b1b213375c5580f9eb655cb6207601b053606cb34d073abc3318aeea180da8",
+  "kod/maske4.py": "91610db523f5783d7a284003f9e2afc8b6dce5975e0afa6172eb97a1a68c567f",
+  "kod/kosum.py": "8cdb6d61316e59470a02660f7e2b580faed8f31f0ac0300a191c06ec214001a6",
+  "kod/kraterler.py": "727d6e58fc99c5f7c775ba5810318304df8c4b9b9ff173ead469bef8190973c6",
+  "kod/veri.py": "27dc577e73f38ea5fc03d2aad6cc03e5b56fc8d928012b8e7c4b0dcd14261fc8",
+  "cikti/puan_parametreleri_k.json": "d94ee45ec4d7078789984230c79d94943fe0a207141761941432dbf1749db359"
+ }
+}

@@ -1,0 +1,310 @@
+[
+ {
+  "kare": 1,
+  "grup": "haritali",
+  "ad": "haritali2",
+  "vadi": 1,
+  "dal": 0
+ },
+ {
+  "kare": 2,
+  "grup": "ilk20",
+  "ad": "T020",
+  "vadi": 1,
+  "dal": 1
+ },
+ {
+  "kare": 3,
+  "grup": "dunya",
+  "ad": "Pitigliano",
+  "vadi": 2,
+  "dal": 2
+ },
+ {
+  "kare": 4,
+  "grup": "haritasiz",
+  "ad": "haritasiz9",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 5,
+  "grup": "haritali",
+  "ad": "haritali9",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 6,
+  "grup": "ilk20",
+  "ad": "T019",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 7,
+  "grup": "ilk20",
+  "ad": "T012",
+  "vadi": 2,
+  "dal": 0
+ },
+ {
+  "kare": 8,
+  "grup": "ilk20",
+  "ad": "T001",
+  "vadi": 2,
+  "dal": 2
+ },
+ {
+  "kare": 9,
+  "grup": "ilk20",
+  "ad": "T018",
+  "vadi": 1,
+  "dal": 0
+ },
+ {
+  "kare": 10,
+  "grup": "ilk20",
+  "ad": "T003",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 11,
+  "grup": "haritali",
+  "ad": "haritali5",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 12,
+  "grup": "ilk20",
+  "ad": "T010",
+  "vadi": 2,
+  "dal": 1
+ },
+ {
+  "kare": 13,
+  "grup": "ilk20",
+  "ad": "T004",
+  "vadi": 1,
+  "dal": 1
+ },
+ {
+  "kare": 14,
+  "grup": "haritali",
+  "ad": "haritali6",
+  "vadi": 1,
+  "dal": 0
+ },
+ {
+  "kare": 15,
+  "grup": "ilk20",
+  "ad": "T017",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 16,
+  "grup": "haritasiz",
+  "ad": "haritasiz5",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 17,
+  "grup": "haritasiz",
+  "ad": "haritasiz4",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 18,
+  "grup": "haritali",
+  "ad": "haritali8",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 19,
+  "grup": "haritasiz",
+  "ad": "haritasiz2",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 20,
+  "grup": "ilk20",
+  "ad": "T002",
+  "vadi": 2,
+  "dal": 0
+ },
+ {
+  "kare": 21,
+  "grup": "haritasiz",
+  "ad": "haritasiz3",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 22,
+  "grup": "dunya",
+  "ad": "Norchia",
+  "vadi": 2,
+  "dal": 2
+ },
+ {
+  "kare": 23,
+  "grup": "ilk20",
+  "ad": "T006",
+  "vadi": 2,
+  "dal": 0
+ },
+ {
+  "kare": 24,
+  "grup": "ilk20",
+  "ad": "T014",
+  "vadi": 2,
+  "dal": 1
+ },
+ {
+  "kare": 25,
+  "grup": "haritali",
+  "ad": "haritali10",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 26,
+  "grup": "haritasiz",
+  "ad": "haritasiz7",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 27,
+  "grup": "dunya",
+  "ad": "Gülşehir",
+  "vadi": 2,
+  "dal": 2
+ },
+ {
+  "kare": 28,
+  "grup": "haritali",
+  "ad": "haritali3",
+  "vadi": 1,
+  "dal": 0
+ },
+ {
+  "kare": 29,
+  "grup": "ilk20",
+  "ad": "T009",
+  "vadi": 1,
+  "dal": 0
+ },
+ {
+  "kare": 30,
+  "grup": "haritasiz",
+  "ad": "haritasiz10",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 31,
+  "grup": "ilk20",
+  "ad": "T013",
+  "vadi": 2,
+  "dal": 1
+ },
+ {
+  "kare": 32,
+  "grup": "ilk20",
+  "ad": "T015",
+  "vadi": 2,
+  "dal": 2
+ },
+ {
+  "kare": 33,
+  "grup": "haritali",
+  "ad": "haritali4",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 34,
+  "grup": "haritali",
+  "ad": "haritali7",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 35,
+  "grup": "haritasiz",
+  "ad": "haritasiz8",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 36,
+  "grup": "ilk20",
+  "ad": "T005",
+  "vadi": 2,
+  "dal": 2
+ },
+ {
+  "kare": 37,
+  "grup": "ilk20",
+  "ad": "T007",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 38,
+  "grup": "haritasiz",
+  "ad": "haritasiz1",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 39,
+  "grup": "ilk20",
+  "ad": "T016",
+  "vadi": 2,
+  "dal": 2
+ },
+ {
+  "kare": 40,
+  "grup": "ilk20",
+  "ad": "T008",
+  "vadi": 1,
+  "dal": 0
+ },
+ {
+  "kare": 41,
+  "grup": "haritali",
+  "ad": "haritali1",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 42,
+  "grup": "haritasiz",
+  "ad": "haritasiz6",
+  "vadi": 0,
+  "dal": 0
+ },
+ {
+  "kare": 43,
+  "grup": "ilk20",
+  "ad": "T011",
+  "vadi": 1,
+  "dal": 0
+ },
+ {
+  "kare": 44,
+  "grup": "dunya",
+  "ad": "Göreme",
+  "vadi": 2,
+  "dal": 2
+ }
+]

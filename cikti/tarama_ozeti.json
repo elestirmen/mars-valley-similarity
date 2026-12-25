@@ -1,0 +1,42 @@
+{
+ "kare": 1802500,
+ "uygun": 1488935,
+ "haritali_uygun": 48507,
+ "enlem": [
+  -59.93175506591797,
+  59.93175506591797
+ ],
+ "en_yuksek_kaba": 93.79813644011413,
+ "yeni_alan_kare": 20070,
+ "yeni_alan_auc": 0.805197,
+ "guclu": {
+  "esik": 72.1580434807532,
+  "kare": 28010,
+  "uygunlarda_yuzde": 1.88,
+  "haritali": 9742,
+  "haritalilarda_yuzde": 20.1,
+  "haritasizlarda_yuzde": 1.27,
+  "en_yakin_vadi": {
+   "Göreme": 12436,
+   "Damsa": 8485,
+   "Karlık": 1453,
+   "Soğanlı": 275,
+   "Ihlara": 5361
+  }
+ },
+ "orta": {
+  "esik": 57.11693368655494,
+  "kare": 140941,
+  "uygunlarda_yuzde": 9.47,
+  "haritali": 25278,
+  "haritalilarda_yuzde": 52.1,
+  "haritasizlarda_yuzde": 8.03,
+  "en_yakin_vadi": {
+   "Göreme": 61848,
+   "Damsa": 40133,
+   "Karlık": 5971,
+   "Soğanlı": 504,
+   "Ihlara": 32485
+  }
+ }
+}

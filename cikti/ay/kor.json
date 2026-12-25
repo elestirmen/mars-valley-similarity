@@ -1,0 +1,25 @@
+{
+ "goz1": {
+  "ortalama": {
+   "ay ilk 20": 2.08,
+   "ay oluk": 1.15,
+   "ay rastgele": 0.5,
+   "mars ilk 10": 2.9,
+   "benzer": 6.33,
+   "benzemez": 3.5
+  },
+  "guvenilir": true
+ },
+ "goz2": {
+  "ortalama": {
+   "ay ilk 20": 1.7,
+   "ay oluk": 1.05,
+   "ay rastgele": 0.55,
+   "mars ilk 10": 2.55,
+   "benzer": 5.83,
+   "benzemez": 2.75
+  },
+  "guvenilir": true
+ },
+ "iki_goz_bagintisi": 0.937
+}

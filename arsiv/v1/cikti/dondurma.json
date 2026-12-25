@@ -1,0 +1,13 @@
+{
+ "zaman": "2026-12-23T23:17:46",
+ "sha256": {
+  "puan_tanimi.md": "353d13c33d7d8d3eba2c2fd4747046205a533d0a9cae7cb51ac37d954dd78b1a",
+  "kod/olcum.py": "64388d31490698e31e4dd223050b59772f3d4964dfab9aeab8703c96e6fb0731",
+  "kod/puan.py": "3124d7edb9b1846ed3514fd6e789f32c5f39a814fdaecefd7d75bda1dd69935d",
+  "kod/kosum.py": "907f7115378cf1d15f805fea99a276617bb22c7d239c514988b82272ab647dd1",
+  "kod/kraterler.py": "727d6e58fc99c5f7c775ba5810318304df8c4b9b9ff173ead469bef8190973c6",
+  "kod/alanlar.py": "2b4ed8780a7841c7e2ac1abfe505e5559f06bc0771f0146f1e4acc86e1d4031d",
+  "kod/veri.py": "27dc577e73f38ea5fc03d2aad6cc03e5b56fc8d928012b8e7c4b0dcd14261fc8",
+  "cikti/puan_parametreleri.json": "073a0de11c63e58d2ca81cd1ca393d2c600be174f67c5b5477aa0d502c71873b"
+ }
+}

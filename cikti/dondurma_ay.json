@@ -1,0 +1,16 @@
+{
+ "zaman": "2026-12-24T22:05:48",
+ "sha256": {
+  "ay_tanimi.md": "2d940ae5772356aba69253738851d3d4cca8cdac7ed4b2f04c4469844f32da96",
+  "kod/ay.py": "7a2c1a3bfdb499a07f3a7db96d59420d6d066a28287ddb92bfebac79e0309dac",
+  "kod/ay_alanlar.py": "fa03ddd9d6f31f03ea60713243bba876a8a2e9ae47c40a8bd7493da446c19344",
+  "kod/31_ay_pilot.py": "230ad1d6197c53d94d0d83b68dc5a05f4436ddf22fc0ddc6a5fb35fbd3989805",
+  "cikti/ay/kareler.json": "a1daabadd5705633a2aa297113913b15aced071343accd70df29b587fef92e9a",
+  "cikti/ay/aktarim.json": "d6756bc7e78f01dffa6187f965f462381bb6300732ecb23d0281d10f45d6275e",
+  "kod/olcum.py": "6b3dc78690604584a4487eade9002f21f2779452f31f0836106851e0a301cc4e",
+  "kod/puan.py": "13702e0d542d57e9adec3ff8bd92a907cdfb3e02221e4524ef0ffe16e67e405e",
+  "kod/puan_k.py": "99b1b213375c5580f9eb655cb6207601b053606cb34d073abc3318aeea180da8",
+  "kod/maske4.py": "91610db523f5783d7a284003f9e2afc8b6dce5975e0afa6172eb97a1a68c567f",
+  "cikti/puan_parametreleri_k.json": "d94ee45ec4d7078789984230c79d94943fe0a207141761941432dbf1749db359"
+ }
+}

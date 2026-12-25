@@ -1,0 +1,11 @@
+{
+ "n": 610,
+ "spearman": 0.998897106827625,
+ "ilk20_kaba40": 20,
+ "guclu_45ustu": 1.0,
+ "fark_ortanca": -0.05210809663802607,
+ "fark_mutlak_p90": 1.3228335350104017,
+ "kaba_guclu_esik": 57.82528929047758,
+ "kaba_orta_esik": 51.70721163202475,
+ "gecti": true
+}

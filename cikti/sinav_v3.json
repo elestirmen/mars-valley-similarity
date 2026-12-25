@@ -1,0 +1,78 @@
+{
+ "siralama": true,
+ "yuzdelik": true,
+ "auc_yakin": 0.82658437452958,
+ "auc_rastgele": 0.9108891108891108,
+ "ilk20_vadili": 17,
+ "gecti": true,
+ "yer": {
+  "Norchia, Tuscia tüf vadileri (İtalya)": {
+   "beklenti": "yüksek",
+   "enlem": 42.335,
+   "boylam": 11.95,
+   "merkez": 62.44674275112634,
+   "ortanca": 62.44674275112634,
+   "merkez_yuzde": 90.0,
+   "ortanca_yuzde": 90.0
+  },
+  "Frig Vadisi, Ayazini": {
+   "beklenti": "yüksek",
+   "enlem": 39.01,
+   "boylam": 30.56,
+   "merkez": 63.81855419677539,
+   "ortanca": 63.81855419677539,
+   "merkez_yuzde": 90.0,
+   "ortanca_yuzde": 90.0
+  },
+  "Gülşehir": {
+   "beklenti": "yüksek",
+   "enlem": 38.735,
+   "boylam": 34.6,
+   "merkez": 66.60237217331014,
+   "ortanca": 66.60237217331014,
+   "merkez_yuzde": 92.0,
+   "ortanca_yuzde": 92.0
+  },
+  "Qaidam yardangları (Çin)": {
+   "beklenti": "düşük",
+   "enlem": 38.2,
+   "boylam": 92.7,
+   "merkez": 12.233773799722995,
+   "ortanca": 12.334302998735753,
+   "merkez_yuzde": 10.0,
+   "ortanca_yuzde": 11.0
+  },
+  "Rub al Khali kumulları": {
+   "beklenti": "düşük",
+   "enlem": 20.5,
+   "boylam": 53.0,
+   "merkez": 28.97501847095583,
+   "ortanca": 28.66500918447829,
+   "merkez_yuzde": 50.0,
+   "ortanca_yuzde": 50.0
+  },
+  "Kaçkar Dağları": {
+   "beklenti": "düşük",
+   "enlem": 40.84,
+   "boylam": 41.15,
+   "merkez": 30.69377675659057,
+   "ortanca": 30.69377675659057,
+   "merkez_yuzde": 54.0,
+   "ortanca_yuzde": 54.0
+  },
+  "Süphan Dağı": {
+   "beklenti": "düşük",
+   "enlem": 38.93,
+   "boylam": 42.83,
+   "merkez": 30.9408019268097,
+   "ortanca": 32.066735564017634,
+   "merkez_yuzde": 54.0,
+   "ortanca_yuzde": 55.00000000000001
+  }
+ },
+ "n": {
+  "sinav_rastgele": 165,
+  "sinav_vadili": 91,
+  "sinav_yakin": 73
+ }
+}

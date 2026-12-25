@@ -1,0 +1,29 @@
+{
+ "auc": 0.6766666666666666,
+ "auc_belirgin": 0.5866666666666667,
+ "etiket": {
+  "M093": 1,
+  "M138": 1,
+  "Warrego Valles 3": 2,
+  "Warrego Valles 1": 1,
+  "Nanedi Valles 2": 1,
+  "Nanedi Valles 4": 1,
+  "Nirgal Vallis 1": 2,
+  "Nanedi Valles 3": 2,
+  "Nirgal Vallis 3": 2,
+  "Nirgal Vallis 2": 2
+ },
+ "sira": {
+  "M093": 15,
+  "M138": 17,
+  "Warrego Valles 3": 18,
+  "Warrego Valles 1": 49,
+  "Nanedi Valles 2": 61,
+  "Nanedi Valles 4": 68,
+  "Nirgal Vallis 1": 76,
+  "Nanedi Valles 3": 89,
+  "Nirgal Vallis 3": 96,
+  "Nirgal Vallis 2": 99
+ },
+ "n": 175
+}

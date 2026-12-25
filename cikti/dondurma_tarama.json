@@ -1,0 +1,80 @@
+{
+ "zaman": "2026-12-24T08:36:01",
+ "sha256": {
+  "tarama_tanimi.md": "19669dcda27b80643d9bfc61df466427b58c9ab5ae940478dfdeed92fb00bd87",
+  "kod/tarama.py": "549f94e64fbc27a3047259ce61781ca97f1243a147f77fdaee31057699fefd3a",
+  "cikti/puan_parametreleri.json": "2c1e37d4f42a92a76d00fb05c308c28242d804d0180c5fae80442c85445808f4",
+  "kod/olcum.py": "6b3dc78690604584a4487eade9002f21f2779452f31f0836106851e0a301cc4e",
+  "kod/puan.py": "13702e0d542d57e9adec3ff8bd92a907cdfb3e02221e4524ef0ffe16e67e405e",
+  "kod/kraterler.py": "727d6e58fc99c5f7c775ba5810318304df8c4b9b9ff173ead469bef8190973c6",
+  "kod/vadi_haritasi.py": "9485e960e5f9a7dd0dd6cf35323fed892af9e7ad8364f21d69ff21cfac0cf68d",
+  "kod/puan_k.py": "99b1b213375c5580f9eb655cb6207601b053606cb34d073abc3318aeea180da8",
+  "kod/22_kapadokya_sinavi.py": "408587327dbb4fd62f5dca8e4c633b3c8d5c963e71e13bf35c832d80435ec9c1",
+  "cikti/puan_parametreleri_k.json": "d94ee45ec4d7078789984230c79d94943fe0a207141761941432dbf1749db359",
+  "kod/kor_yonerge.txt": "87716160ec8a2ba3f4028796b1dcca9dee5f15cd31758d5a5f8187b7ae4f3a8b",
+  "kod/24_kor_benzerlik.py": "e4960cb4c907aa1e07292536bf7bdc56954fc3f0c944958f309e6903f918ea06",
+  "kod/maske4.py": "91610db523f5783d7a284003f9e2afc8b6dce5975e0afa6172eb97a1a68c567f"
+ },
+ "degisiklik": [
+  {
+   "zaman": "2026-12-24T09:01:03",
+   "dosya": "kod/tarama.py",
+   "eski": "575dd13b5bee1912c602d1b2e44a64f823ad2a03f3408e6ecfcd2c553bd97792",
+   "neden": "yalniz dosya acma ve hata yakalama: indirme surerken buyuyen dosya her parcada yeniden acilir; olcum ve puan degismedi"
+  },
+  {
+   "zaman": "2026-12-24T13:02:04",
+   "dosya": "tarama_tanimi.md",
+   "eski": "2113fcc0e2ba52ef218ea71c6a884333e326058325b36b74b219b647e8c7e256",
+   "neden": "Degisiklik 1: bes vadili basvuru ve uc ek inceleme; sinavdan ve siralamadan once"
+  },
+  {
+   "zaman": "2026-12-24T13:07:54",
+   "dosya": "kod/tarama.py",
+   "eski": "f53cc68f737789c6c9cb1aac803d4fc3a5137799f7788b9f9376a23b1909a0fa",
+   "neden": "Degisiklik 1 geregi eleme bes vadiye gore; eski parcalar sonda tamamlanir. Olculer iki blokta birebir ayni."
+  },
+  {
+   "zaman": "2026-12-24T15:52:47",
+   "dosya": "tarama_tanimi.md",
+   "eski": "0d3a21eacc968f3b4dd6f5ecdcdb6435ddfeec75838826afe309de79d3121682",
+   "neden": "Degisiklik 2: ikinci goz Codex ve kor gorsel incelemenin ayrintilari; siralama gorulmeden, siralama kurali ayni"
+  },
+  {
+   "zaman": "2026-12-24T15:55:39",
+   "dosya": "kod/kor_yonerge.txt",
+   "eski": null,
+   "neden": "Degisiklik 2: kor gorsel inceleme betigi ve yonergesi eklendi; aday siralamasi gorulmeden"
+  },
+  {
+   "zaman": "2026-12-24T15:55:39",
+   "dosya": "kod/24_kor_benzerlik.py",
+   "eski": null,
+   "neden": "Degisiklik 2: kor gorsel inceleme betigi ve yonergesi eklendi; aday siralamasi gorulmeden"
+  },
+  {
+   "zaman": "2026-12-24T20:45:01",
+   "dosya": "tarama_tanimi.md",
+   "eski": "07ba47961509d4aa354d877399653650c928e6ced08e36269959cdda5a601cf9",
+   "neden": "Degisiklik 3: 200 km ustu kraterlerde duvar halkasinin genisligi sinirlandi; aday siralamasi gorulmeden. 200 km ve altinda maske ayni (300 yer), etkilenmeyen karelerin olculeri birebir ayni."
+  },
+  {
+   "zaman": "2026-12-24T20:45:01",
+   "dosya": "kod/tarama.py",
+   "eski": "3447feeb8135d29b74687a4527d43fac5fada78dad20f2f30c0bf54c8c9b0530",
+   "neden": "Degisiklik 3: 200 km ustu kraterlerde duvar halkasinin genisligi sinirlandi; aday siralamasi gorulmeden. 200 km ve altinda maske ayni (300 yer), etkilenmeyen karelerin olculeri birebir ayni."
+  },
+  {
+   "zaman": "2026-12-24T20:45:01",
+   "dosya": "kod/maske4.py",
+   "eski": null,
+   "neden": "Degisiklik 3: 200 km ustu kraterlerde duvar halkasinin genisligi sinirlandi; aday siralamasi gorulmeden. 200 km ve altinda maske ayni (300 yer), etkilenmeyen karelerin olculeri birebir ayni."
+  },
+  {
+   "zaman": "2026-12-25T21:26:35",
+   "dosya": "tarama_tanimi.md",
+   "eski": "4f6cb0315eb870e31743b3aba4f3f6f0e296dd047ece17ff76ee070fa4edb2bc",
+   "neden": "Yayim icin ifade duzeltmesi, butun sinamalardan sonra: calisma surecine ait sozler cikarildi. Kural, sayi ve tarih degismedi."
+  }
+ ]
+}

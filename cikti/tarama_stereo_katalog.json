@@ -1,0 +1,910 @@
+[
+ {
+  "ad": "T001",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T002",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T003",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T004",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T005",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T006",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T007",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T008",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T009",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T010",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T011",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T012",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T013",
+  "usgs": [
+   [
+    1.0,
+    "ctx",
+    "P16_007407_1674_XI_12S174W__N09_066034_1681_XN_11S174W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/P16_007407_1674_XI_12S174W__N09_066034_1681_XN_11S174W/P16_007407_1674_XI_12S174W__N09_066034_1681_XN_11S174W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "P16_007407_1674_XI_12S174W__K05_055273_1688_XI_11S174W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/P16_007407_1674_XI_12S174W__K05_055273_1688_XI_11S174W/P16_007407_1674_XI_12S174W__K05_055273_1688_XI_11S174W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "P16_007407_1674_XI_12S174W__F03_036812_1688_XI_11S174W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/P16_007407_1674_XI_12S174W__F03_036812_1688_XI_11S174W/P16_007407_1674_XI_12S174W__F03_036812_1688_XI_11S174W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "P16_007407_1674_XI_12S174W__D21_035467_1688_XN_11S174W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/P16_007407_1674_XI_12S174W__D21_035467_1688_XN_11S174W/P16_007407_1674_XI_12S174W__D21_035467_1688_XN_11S174W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "P16_007407_1674_XI_12S174W__D20_035190_1689_XI_11S174W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/P16_007407_1674_XI_12S174W__D20_035190_1689_XI_11S174W/P16_007407_1674_XI_12S174W__D20_035190_1689_XI_11S174W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "N09_066034_1681_XN_11S174W__N04_063792_1688_XI_11S174W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/N09_066034_1681_XN_11S174W__N04_063792_1688_XI_11S174W/N09_066034_1681_XN_11S174W__N04_063792_1688_XI_11S174W-DEM-geoid-adj.tif"
+    ]
+   ]
+  ],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T014",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T015",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T016",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T017",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T018",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T019",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T020",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T021",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T022",
+  "usgs": [
+   [
+    1.0,
+    "ctx",
+    "G21_026319_1741_XN_05S265W__N01_062846_1741_XI_05S265W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/G21_026319_1741_XN_05S265W__N01_062846_1741_XI_05S265W/G21_026319_1741_XN_05S265W__N01_062846_1741_XI_05S265W_dtm.tif"
+    ]
+   ]
+  ],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T023",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T024",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T025",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T026",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T027",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T028",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T029",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T030",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T031",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T032",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T033",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T034",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T035",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T036",
+  "usgs": [
+   [
+    1.0,
+    "ctx",
+    "K16_059563_1993_XN_19N284W__N14_067687_1994_XN_19N284W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/K16_059563_1993_XN_19N284W__N14_067687_1994_XN_19N284W/K16_059563_1993_XN_19N284W__N14_067687_1994_XN_19N284W_dtm.tif"
+    ]
+   ],
+   [
+    0.78,
+    "ctx",
+    "P05_002809_1975_XI_17N283W__P13_006000_1974_XI_17N283W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/P05_002809_1975_XI_17N283W__P13_006000_1974_XI_17N283W/P05_002809_1975_XI_17N283W__P13_006000_1974_XI_17N283W_dtm.tif"
+    ]
+   ]
+  ],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T037",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T038",
+  "usgs": [
+   [
+    1.0,
+    "ctx",
+    "B06_011997_1699_XN_10S218W__P04_002754_1702_XI_09S218W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/B06_011997_1699_XN_10S218W__P04_002754_1702_XI_09S218W/B06_011997_1699_XN_10S218W__P04_002754_1702_XI_09S218W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "B06_011997_1699_XN_10S218W__K04_054879_1710_XN_09S218W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/B06_011997_1699_XN_10S218W__K04_054879_1710_XN_09S218W/B06_011997_1699_XN_10S218W__K04_054879_1710_XN_09S218W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    0.78,
+    "ctx",
+    "B09_012986_1704_XN_09S218W__B06_011997_1699_XN_10S218W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/B09_012986_1704_XN_09S218W__B06_011997_1699_XN_10S218W/B09_012986_1704_XN_09S218W__B06_011997_1699_XN_10S218W-DEM-geoid-adj.tif"
+    ]
+   ]
+  ],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T039",
+  "usgs": [
+   [
+    0.96,
+    "ctx",
+    "F23_044969_1592_XN_20S014W__J19_052208_1592_XN_20S014W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/F23_044969_1592_XN_20S014W__J19_052208_1592_XN_20S014W/F23_044969_1592_XN_20S014W__J19_052208_1592_XN_20S014W_dtm.tif"
+    ]
+   ]
+  ],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T040",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T041",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T042",
+  "usgs": [
+   [
+    0.35,
+    "ctx",
+    "B17_016412_1749_XN_05S151W__N15_068078_1777_XI_02S152W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/B17_016412_1749_XN_05S151W__N15_068078_1777_XI_02S152W/B17_016412_1749_XN_05S151W__N15_068078_1777_XI_02S152W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    0.22,
+    "ctx",
+    "B17_016412_1749_XN_05S151W__P17_007762_1760_XN_04S151W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/B17_016412_1749_XN_05S151W__P17_007762_1760_XN_04S151W/B17_016412_1749_XN_05S151W__P17_007762_1760_XN_04S151W-DEM-geoid-adj.tif"
+    ]
+   ]
+  ],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T043",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T044",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T045",
+  "usgs": [
+   [
+    1.0,
+    "ctx",
+    "G23_027173_1631_XI_16S179W__K01_053915_1631_XI_16S179W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/G23_027173_1631_XI_16S179W__K01_053915_1631_XI_16S179W/G23_027173_1631_XI_16S179W__K01_053915_1631_XI_16S179W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    0.05,
+    "ctx",
+    "K01_053915_1631_XI_16S179W__J07_047454_1642_XN_15S178W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/K01_053915_1631_XI_16S179W__J07_047454_1642_XN_15S178W/K01_053915_1631_XI_16S179W__J07_047454_1642_XN_15S178W-DEM-geoid-adj.tif"
+    ]
+   ]
+  ],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T046",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T047",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T048",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T049",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T050",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T051",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T052",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T053",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T054",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T055",
+  "usgs": [
+   [
+    1.0,
+    "ctx",
+    "F16_041877_1665_XN_13S203W__B17_016282_1665_XN_13S203W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/F16_041877_1665_XN_13S203W__B17_016282_1665_XN_13S203W/F16_041877_1665_XN_13S203W__B17_016282_1665_XN_13S203W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "F04_037169_1659_XN_14S202W__F16_041877_1665_XN_13S203W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/F04_037169_1659_XN_14S202W__F16_041877_1665_XN_13S203W/F04_037169_1659_XN_14S202W__F16_041877_1665_XN_13S203W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "F04_037169_1659_XN_14S202W__B17_016282_1665_XN_13S203W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/F04_037169_1659_XN_14S202W__B17_016282_1665_XN_13S203W/F04_037169_1659_XN_14S202W__B17_016282_1665_XN_13S203W-DEM-geoid-adj.tif"
+    ]
+   ]
+  ],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T056",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T057",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T058",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T059",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T060",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T061",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T062",
+  "usgs": [
+   [
+    1.0,
+    "ctx",
+    "N06_064609_1708_XN_09S161W__B17_016386_1708_XN_09S161W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/N06_064609_1708_XN_09S161W__B17_016386_1708_XN_09S161W/N06_064609_1708_XN_09S161W__B17_016386_1708_XN_09S161W-DEM-geoid-adj.tif"
+    ]
+   ]
+  ],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T063",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T064",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T065",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T066",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T067",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T068",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T069",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T070",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T071",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T072",
+  "usgs": [
+   [
+    1.0,
+    "ctx",
+    "D20_035176_1748_XN_05S152W__D09_030851_1756_XI_04S152W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/D20_035176_1748_XN_05S152W__D09_030851_1756_XI_04S152W/D20_035176_1748_XN_05S152W__D09_030851_1756_XI_04S152W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "D09_030851_1756_XI_04S152W__P02_001657_1745_XN_05S152W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/D09_030851_1756_XI_04S152W__P02_001657_1745_XN_05S152W/D09_030851_1756_XI_04S152W__P02_001657_1745_XN_05S152W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "D09_030772_1756_XI_04S152W__P15_007037_1751_XN_04S152W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/D09_030772_1756_XI_04S152W__P15_007037_1751_XN_04S152W/D09_030772_1756_XI_04S152W__P15_007037_1751_XN_04S152W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "D09_030772_1756_XI_04S152W__P02_001657_1745_XN_05S152W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/D09_030772_1756_XI_04S152W__P02_001657_1745_XN_05S152W/D09_030772_1756_XI_04S152W__P02_001657_1745_XN_05S152W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "D09_030772_1756_XI_04S152W__D20_035176_1748_XN_05S152W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/D09_030772_1756_XI_04S152W__D20_035176_1748_XN_05S152W/D09_030772_1756_XI_04S152W__D20_035176_1748_XN_05S152W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "D09_030772_1756_XI_04S152W__D09_030851_1756_XI_04S152W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/D09_030772_1756_XI_04S152W__D09_030851_1756_XI_04S152W/D09_030772_1756_XI_04S152W__D09_030851_1756_XI_04S152W-DEM-geoid-adj.tif"
+    ]
+   ]
+  ],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T073",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T074",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T075",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T076",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T077",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T078",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T079",
+  "usgs": [
+   [
+    1.0,
+    "ctx",
+    "N14_068014_1665_XN_13S203W__B17_016282_1665_XN_13S203W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/N14_068014_1665_XN_13S203W__B17_016282_1665_XN_13S203W/N14_068014_1665_XN_13S203W__B17_016282_1665_XN_13S203W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    0.87,
+    "ctx",
+    "B17_016282_1665_XN_13S203W__K22_061868_1642_XI_15S203W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/B17_016282_1665_XN_13S203W__K22_061868_1642_XI_15S203W/B17_016282_1665_XN_13S203W__K22_061868_1642_XI_15S203W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    0.61,
+    "ctx",
+    "G19_025697_1642_XN_15S203W__B17_016282_1665_XN_13S203W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/G19_025697_1642_XN_15S203W__B17_016282_1665_XN_13S203W/G19_025697_1642_XN_15S203W__B17_016282_1665_XN_13S203W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    0.58,
+    "ctx",
+    "G19_025697_1642_XN_15S203W__K22_061868_1642_XI_15S203W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/G19_025697_1642_XN_15S203W__K22_061868_1642_XI_15S203W/G19_025697_1642_XN_15S203W__K22_061868_1642_XI_15S203W-DEM-geoid-adj.tif"
+    ]
+   ]
+  ],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T080",
+  "usgs": [
+   [
+    1.0,
+    "ctx",
+    "D22_035945_1732_XN_06S267W__F02_036433_1732_XN_06S267W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/D22_035945_1732_XN_06S267W__F02_036433_1732_XN_06S267W/D22_035945_1732_XN_06S267W__F02_036433_1732_XN_06S267W_dtm.tif"
+    ]
+   ]
+  ],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T081",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T082",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T083",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T084",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T085",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T086",
+  "usgs": [
+   [
+    1.0,
+    "ctx",
+    "N10_066194_1582_XI_21S221W__B18_016652_1588_XN_21S221W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/N10_066194_1582_XI_21S221W__B18_016652_1588_XN_21S221W/N10_066194_1582_XI_21S221W__B18_016652_1588_XN_21S221W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "K05_055499_1588_XN_21S221W__N10_066194_1582_XI_21S221W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/K05_055499_1588_XN_21S221W__N10_066194_1582_XI_21S221W/K05_055499_1588_XN_21S221W__N10_066194_1582_XI_21S221W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "K04_054866_1579_XN_22S221W__N10_066194_1582_XI_21S221W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/K04_054866_1579_XN_22S221W__N10_066194_1582_XI_21S221W/K04_054866_1579_XN_22S221W__N10_066194_1582_XI_21S221W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "K04_054866_1579_XN_22S221W__K05_055499_1588_XN_21S221W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/K04_054866_1579_XN_22S221W__K05_055499_1588_XN_21S221W/K04_054866_1579_XN_22S221W__K05_055499_1588_XN_21S221W-DEM-geoid-adj.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "B07_012406_1583_XI_21S221W__N10_066194_1582_XI_21S221W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/B07_012406_1583_XI_21S221W__N10_066194_1582_XI_21S221W/B07_012406_1583_XI_21S221W__N10_066194_1582_XI_21S221W-DEM-geoid-adj.tif"
+    ]
+   ]
+  ],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T087",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T088",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T089",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T090",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T091",
+  "usgs": [
+   [
+    1.0,
+    "ctx",
+    "P15_006954_1871_XI_07N047W__B17_016250_1870_XN_07N047W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/P15_006954_1871_XI_07N047W__B17_016250_1870_XN_07N047W/P15_006954_1871_XI_07N047W__B17_016250_1870_XN_07N047W_dtm.tif"
+    ]
+   ]
+  ],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T092",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T093",
+  "usgs": [
+   [
+    1.0,
+    "ctx",
+    "F02_036715_1941_XI_14N050W__F04_037348_1941_XI_14N050W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/F02_036715_1941_XI_14N050W__F04_037348_1941_XI_14N050W/F02_036715_1941_XI_14N050W__F04_037348_1941_XI_14N050W_dtm.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "D20_035159_1939_XN_13N050W__F02_036425_1943_XN_14N050W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/D20_035159_1939_XN_13N050W__F02_036425_1943_XN_14N050W/D20_035159_1939_XN_13N050W__F02_036425_1943_XN_14N050W_dtm.tif"
+    ]
+   ]
+  ],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T094",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T095",
+  "usgs": [
+   [
+    0.11,
+    "hirise",
+    "DTEEC_050127_1445_020774_1445_G01",
+    []
+   ]
+  ],
+  "pds_hirise": 1
+ },
+ {
+  "ad": "T096",
+  "usgs": [
+   [
+    1.0,
+    "ctx",
+    "K21_061673_1987_XN_18N283W__K21_061739_1987_XN_18N283W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/K21_061673_1987_XN_18N283W__K21_061739_1987_XN_18N283W/K21_061673_1987_XN_18N283W__K21_061739_1987_XN_18N283W_dtm.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "K14_058996_1985_XN_18N282W__K14_058930_1986_XN_18N282W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/K14_058996_1985_XN_18N282W__K14_058930_1986_XN_18N282W/K14_058996_1985_XN_18N282W__K14_058930_1986_XN_18N282W_dtm.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "K13_058574_1983_XN_18N282W__K13_058640_1983_XN_18N282W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/K13_058574_1983_XN_18N282W__K13_058640_1983_XN_18N282W/K13_058574_1983_XN_18N282W__K13_058640_1983_XN_18N282W_dtm.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "K06_055567_1983_XN_18N283W__K05_055501_1983_XN_18N283W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/K06_055567_1983_XN_18N283W__K05_055501_1983_XN_18N283W/K06_055567_1983_XN_18N283W__K05_055501_1983_XN_18N283W_dtm.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "J03_045994_1986_XN_18N282W__J03_046060_1986_XN_18N282W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/J03_045994_1986_XN_18N282W__J03_046060_1986_XN_18N282W/J03_045994_1986_XN_18N282W__J03_046060_1986_XN_18N282W_dtm.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "D14_032794_1989_XN_18N282W__D15_033216_1989_XN_18N282W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/D14_032794_1989_XN_18N282W__D15_033216_1989_XN_18N282W/D14_032794_1989_XN_18N282W__D15_033216_1989_XN_18N282W_dtm.tif"
+    ]
+   ]
+  ],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T097",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T098",
+  "usgs": [],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T099",
+  "usgs": [
+   [
+    1.0,
+    "ctx",
+    "P04_002756_1826_XI_02N275W__P05_002822_1822_XI_02N275W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/P04_002756_1826_XI_02N275W__P05_002822_1822_XI_02N275W/P04_002756_1826_XI_02N275W__P05_002822_1822_XI_02N275W_dtm.tif"
+    ]
+   ],
+   [
+    1.0,
+    "ctx",
+    "B22_018223_1824_XN_02N275W__B22_018368_1824_XN_02N275W",
+    [
+     "https://astrogeo-ard.s3-us-west-2.amazonaws.com/mars/mro/ctx/controlled/usgs/B22_018223_1824_XN_02N275W__B22_018368_1824_XN_02N275W/B22_018223_1824_XN_02N275W__B22_018368_1824_XN_02N275W_dtm.tif"
+    ]
+   ]
+  ],
+  "pds_hirise": 0
+ },
+ {
+  "ad": "T100",
+  "usgs": [],
+  "pds_hirise": 0
+ }
+]

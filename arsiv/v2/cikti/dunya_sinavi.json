@@ -1,0 +1,137 @@
+{
+ "siralama": true,
+ "yuzdelik": true,
+ "auc": 0.7964015151515151,
+ "auc_belirgin": 0.9772727272727273,
+ "gecti": true,
+ "ozet": {
+  "Göreme Milli Parkı özü": {
+   "grup": "başvuru",
+   "beklenti": "başvuru",
+   "merkez": 98.15981317817379,
+   "ortanca": 88.04523742123429,
+   "merkez_yuzde": 100.0,
+   "ortanca_yuzde": 100.0
+  },
+  "Ihlara": {
+   "grup": "geliştirme",
+   "beklenti": "yüksek",
+   "merkez": 58.74160327694899,
+   "ortanca": 61.829849433753736,
+   "merkez_yuzde": 89.0,
+   "ortanca_yuzde": 93.0
+  },
+  "Soğanlı": {
+   "grup": "geliştirme",
+   "beklenti": "yüksek",
+   "merkez": 69.11522323098764,
+   "ortanca": 67.27728572539412,
+   "merkez_yuzde": 95.0,
+   "ortanca_yuzde": 95.0
+  },
+  "Konya Ovası": {
+   "grup": "geliştirme",
+   "beklenti": "düşük",
+   "merkez": 10.67123641887926,
+   "ortanca": 10.624851597268876,
+   "merkez_yuzde": 4.0,
+   "ortanca_yuzde": 4.0
+  },
+  "Büyük Kanyon": {
+   "grup": "geliştirme",
+   "beklenti": "düşük",
+   "merkez": 21.09008632290178,
+   "ortanca": 21.50650614015261,
+   "merkez_yuzde": 39.0,
+   "ortanca_yuzde": 40.0
+  },
+  "Erciyes yamacı": {
+   "grup": "geliştirme",
+   "beklenti": "düşük",
+   "merkez": 36.04218046683538,
+   "ortanca": 36.04218046683538,
+   "merkez_yuzde": 71.0,
+   "ortanca_yuzde": 71.0
+  },
+  "Bandelier": {
+   "grup": "geliştirme",
+   "beklenti": "ara",
+   "merkez": 34.67064507524357,
+   "ortanca": 38.08866384182414,
+   "merkez_yuzde": 69.0,
+   "ortanca_yuzde": 75.0
+  },
+  "Lut yardangları": {
+   "grup": "geliştirme",
+   "beklenti": "ek sınama: düşük",
+   "merkez": 35.64831488823123,
+   "ortanca": 35.64831488823123,
+   "merkez_yuzde": 70.0,
+   "ortanca_yuzde": 70.0
+  },
+  "Damsa vadisi (Mustafapaşa)": {
+   "grup": "sınav",
+   "beklenti": "yüksek",
+   "merkez": 63.522776999009025,
+   "ortanca": 62.233185662027815,
+   "merkez_yuzde": 94.0,
+   "ortanca_yuzde": 93.0
+  },
+  "Koramaz vadisi (Gesi)": {
+   "grup": "sınav",
+   "beklenti": "yüksek",
+   "merkez": 77.09058570999447,
+   "ortanca": 77.09058570999447,
+   "merkez_yuzde": 99.0,
+   "ortanca_yuzde": 99.0
+  },
+  "Owens Boğazı (Bishop tüfü)": {
+   "grup": "sınav",
+   "beklenti": "yüksek",
+   "merkez": 57.99984055327931,
+   "ortanca": 57.99984055327931,
+   "merkez_yuzde": 88.0,
+   "ortanca_yuzde": 88.0
+  },
+  "Harran Ovası": {
+   "grup": "sınav",
+   "beklenti": "düşük",
+   "merkez": 10.945028932640021,
+   "ortanca": 10.945028932640021,
+   "merkez_yuzde": 6.0,
+   "ortanca_yuzde": 6.0
+  },
+  "Aladağlar": {
+   "grup": "sınav",
+   "beklenti": "düşük",
+   "merkez": 23.208423930477213,
+   "ortanca": 23.249508992402067,
+   "merkez_yuzde": 42.0,
+   "ortanca_yuzde": 42.0
+  },
+  "Hasandağı yamacı": {
+   "grup": "sınav",
+   "beklenti": "düşük",
+   "merkez": 39.637451687253424,
+   "ortanca": 40.74052103974627,
+   "merkez_yuzde": 76.0,
+   "ortanca_yuzde": 77.0
+  },
+  "Borkou yardangları (Çad)": {
+   "grup": "sınav",
+   "beklenti": "düşük",
+   "merkez": 53.1465940498633,
+   "ortanca": 50.81444677724613,
+   "merkez_yuzde": 85.0,
+   "ortanca_yuzde": 85.0
+  },
+  "Çat vadisi (Nevşehir batısı)": {
+   "grup": "sınav",
+   "beklenti": "ara",
+   "merkez": 66.32737262654975,
+   "ortanca": 66.32737262654975,
+   "merkez_yuzde": 95.0,
+   "ortanca_yuzde": 95.0
+  }
+ }
+}

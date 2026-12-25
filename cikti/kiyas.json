@@ -1,0 +1,855 @@
+{
+ "okunamayan": {
+  "vadiler": 0,
+  "dunya": 0,
+  "goz": 0,
+  "vadili": 0,
+  "vadisiz": 0,
+  "rastgele": 0
+ },
+ "vadi_sinamasi": {
+  "vadili": 2000,
+  "vadisiz": 2000,
+  "hucre": 460,
+  "yontem": {
+   "puan": {
+    "auc": 0.821,
+    "aralik": [
+     0.804,
+     0.837
+    ],
+    "puanin_ustunlugu": 0.0,
+    "fark_aralik95": [
+     0.0,
+     0.0
+    ],
+    "fark_aralik98_75": [
+     0.0,
+     0.0
+    ],
+    "ilk200_vadili": 91.0
+   },
+   "eğim": {
+    "auc": 0.71,
+    "aralik": [
+     0.69,
+     0.73
+    ],
+    "puanin_ustunlugu": 0.111,
+    "fark_aralik95": [
+     0.094,
+     0.127
+    ],
+    "fark_aralik98_75": [
+     0.09,
+     0.132
+    ],
+    "ilk200_vadili": 68.5,
+    "karar": "puan daha iyi"
+   },
+   "yükselti farkı": {
+    "auc": 0.716,
+    "aralik": [
+     0.695,
+     0.735
+    ],
+    "puanin_ustunlugu": 0.105,
+    "fark_aralik95": [
+     0.09,
+     0.121
+    ],
+    "fark_aralik98_75": [
+     0.085,
+     0.125
+    ],
+    "ilk200_vadili": 70.5,
+    "karar": "puan daha iyi"
+   },
+   "eğim + yükselti farkı": {
+    "auc": 0.713,
+    "aralik": [
+     0.693,
+     0.733
+    ],
+    "puanin_ustunlugu": 0.108,
+    "fark_aralik95": [
+     0.092,
+     0.124
+    ],
+    "fark_aralik98_75": [
+     0.087,
+     0.128
+    ],
+    "ilk200_vadili": 68.5,
+    "karar": "puan daha iyi"
+   },
+   "on ölçü, eşit ağırlık": {
+    "auc": 0.805,
+    "aralik": [
+     0.787,
+     0.823
+    ],
+    "puanin_ustunlugu": 0.016,
+    "fark_aralik95": [
+     0.012,
+     0.02
+    ],
+    "fark_aralik98_75": [
+     0.011,
+     0.021
+    ],
+    "ilk200_vadili": 91.0
+   },
+   "vadi ağı dışındaki dokuz ölçü": {
+    "auc": 0.792,
+    "aralik": [
+     0.773,
+     0.81
+    ],
+    "puanin_ustunlugu": 0.029,
+    "fark_aralik95": [
+     0.023,
+     0.035
+    ],
+    "fark_aralik98_75": [
+     0.022,
+     0.037
+    ],
+    "ilk200_vadili": 87.0
+   },
+   "yalnız vadi ağı": {
+    "auc": 0.818,
+    "aralik": [
+     0.803,
+     0.833
+    ],
+    "puanin_ustunlugu": 0.002,
+    "fark_aralik95": [
+     -0.003,
+     0.007
+    ],
+    "fark_aralik98_75": [
+     -0.004,
+     0.009
+    ],
+    "ilk200_vadili": 92.2
+   },
+   "geomorphon": {
+    "auc": 0.719,
+    "aralik": [
+     0.698,
+     0.74
+    ],
+    "puanin_ustunlugu": 0.102,
+    "fark_aralik95": [
+     0.087,
+     0.116
+    ],
+    "fark_aralik98_75": [
+     0.084,
+     0.12
+    ],
+    "ilk200_vadili": 75.5,
+    "karar": "puan daha iyi"
+   },
+   "geomorphon, Jensen-Shannon": {
+    "auc": 0.747,
+    "aralik": [
+     0.728,
+     0.766
+    ],
+    "puanin_ustunlugu": 0.074,
+    "fark_aralik95": [
+     0.061,
+     0.086
+    ],
+    "fark_aralik98_75": [
+     0.059,
+     0.089
+    ],
+    "ilk200_vadili": 79.5
+   },
+   "geomorphon, yalnız biçim payları": {
+    "auc": 0.75,
+    "aralik": [
+     0.731,
+     0.769
+    ],
+    "puanin_ustunlugu": 0.07,
+    "fark_aralik95": [
+     0.058,
+     0.082
+    ],
+    "fark_aralik98_75": [
+     0.055,
+     0.086
+    ],
+    "ilk200_vadili": 76.0
+   },
+   "geomorphon, 600 m": {
+    "auc": 0.689,
+    "aralik": [
+     0.665,
+     0.711
+    ],
+    "puanin_ustunlugu": 0.132,
+    "fark_aralik95": [
+     0.117,
+     0.147
+    ],
+    "fark_aralik98_75": [
+     0.114,
+     0.152
+    ],
+    "ilk200_vadili": 72.0
+   },
+   "geomorphon, 3000 m": {
+    "auc": 0.697,
+    "aralik": [
+     0.677,
+     0.717
+    ],
+    "puanin_ustunlugu": 0.124,
+    "fark_aralik95": [
+     0.106,
+     0.142
+    ],
+    "fark_aralik98_75": [
+     0.101,
+     0.147
+    ],
+    "ilk200_vadili": 68.0
+   }
+  },
+  "ham_olcu": {
+   "egim_p50": {
+    "yon": "büyük olan",
+    "auc": 0.701
+   },
+   "yerel_fark": {
+    "yon": "büyük olan",
+    "auc": 0.707
+   }
+  }
+ },
+ "rastgele": {
+  "kare": 4000,
+  "ust_sayi": 80,
+  "butun_vadili_yuzde": 3.7,
+  "yontem": {
+   "puan": {
+    "ust_vadili_yuzde": 40.0,
+    "puanla_ortak_yuzde": 100.0,
+    "puanla_sira": 1.0
+   },
+   "eğim": {
+    "ust_vadili_yuzde": 16.2,
+    "puanla_ortak_yuzde": 8.8,
+    "puanla_sira": 0.776
+   },
+   "yükselti farkı": {
+    "ust_vadili_yuzde": 8.8,
+    "puanla_ortak_yuzde": 10.0,
+    "puanla_sira": 0.784
+   },
+   "eğim + yükselti farkı": {
+    "ust_vadili_yuzde": 13.8,
+    "puanla_ortak_yuzde": 7.5,
+    "puanla_sira": 0.781
+   },
+   "on ölçü, eşit ağırlık": {
+    "ust_vadili_yuzde": 31.2,
+    "puanla_ortak_yuzde": 72.5,
+    "puanla_sira": 0.987
+   },
+   "vadi ağı dışındaki dokuz ölçü": {
+    "ust_vadili_yuzde": 27.5,
+    "puanla_ortak_yuzde": 53.8,
+    "puanla_sira": 0.971
+   },
+   "yalnız vadi ağı": {
+    "ust_vadili_yuzde": 28.7,
+    "puanla_ortak_yuzde": 42.5,
+    "puanla_sira": 0.954
+   },
+   "geomorphon": {
+    "ust_vadili_yuzde": 13.8,
+    "puanla_ortak_yuzde": 21.2,
+    "puanla_sira": 0.735
+   },
+   "geomorphon, Jensen-Shannon": {
+    "ust_vadili_yuzde": 16.2,
+    "puanla_ortak_yuzde": 25.0,
+    "puanla_sira": 0.843
+   },
+   "geomorphon, yalnız biçim payları": {
+    "ust_vadili_yuzde": 16.2,
+    "puanla_ortak_yuzde": 25.0,
+    "puanla_sira": 0.84
+   },
+   "geomorphon, 600 m": {
+    "ust_vadili_yuzde": 10.0,
+    "puanla_ortak_yuzde": 17.5,
+    "puanla_sira": 0.79
+   },
+   "geomorphon, 3000 m": {
+    "ust_vadili_yuzde": 6.2,
+    "puanla_ortak_yuzde": 8.8,
+    "puanla_sira": 0.524
+   }
+  }
+ },
+ "dunya": {
+  "benzer": [
+   "Koramaz vadisi (Gesi)",
+   "Owens Boğazı (Bishop tüfü)",
+   "Norchia, Tuscia tüf vadileri (İtalya)",
+   "Frig Vadisi, Ayazini",
+   "Gülşehir",
+   "Pitigliano, Tuscia (İtalya)"
+  ],
+  "benzemez": [
+   "Konya Ovası",
+   "Büyük Kanyon",
+   "Erciyes yamacı",
+   "Lut yardangları",
+   "Harran Ovası",
+   "Aladağlar",
+   "Hasandağı yamacı",
+   "Borkou yardangları (Çad)",
+   "Qaidam yardangları (Çin)",
+   "Rub al Khali kumulları",
+   "Kaçkar Dağları",
+   "Süphan Dağı",
+   "Bolkar Dağları",
+   "Namib kumulları"
+  ],
+  "yontem": {
+   "puan": {
+    "auc": 1.0,
+    "tam_ayrim": true,
+    "en_dusuk_benzer": 57.9,
+    "en_yuksek_benzemez": 57.3
+   },
+   "eğim": {
+    "auc": 0.821,
+    "tam_ayrim": false,
+    "en_dusuk_benzer": 73.5,
+    "en_yuksek_benzemez": 98.2
+   },
+   "yükselti farkı": {
+    "auc": 0.893,
+    "tam_ayrim": false,
+    "en_dusuk_benzer": 67.5,
+    "en_yuksek_benzemez": 95.9
+   },
+   "eğim + yükselti farkı": {
+    "auc": 0.857,
+    "tam_ayrim": false,
+    "en_dusuk_benzer": 70.2,
+    "en_yuksek_benzemez": 95.8
+   },
+   "on ölçü, eşit ağırlık": {
+    "auc": 1.0,
+    "tam_ayrim": true,
+    "en_dusuk_benzer": 60.7,
+    "en_yuksek_benzemez": 59.0
+   },
+   "vadi ağı dışındaki dokuz ölçü": {
+    "auc": 0.94,
+    "tam_ayrim": false,
+    "en_dusuk_benzer": 56.5,
+    "en_yuksek_benzemez": 59.9
+   },
+   "yalnız vadi ağı": {
+    "auc": 0.804,
+    "tam_ayrim": false,
+    "en_dusuk_benzer": 59.5,
+    "en_yuksek_benzemez": 100.0
+   },
+   "geomorphon": {
+    "auc": 0.714,
+    "tam_ayrim": false,
+    "en_dusuk_benzer": 54.3,
+    "en_yuksek_benzemez": 69.1
+   },
+   "geomorphon, Jensen-Shannon": {
+    "auc": 0.81,
+    "tam_ayrim": false,
+    "en_dusuk_benzer": 95.2,
+    "en_yuksek_benzemez": 98.5
+   },
+   "geomorphon, yalnız biçim payları": {
+    "auc": 0.857,
+    "tam_ayrim": false,
+    "en_dusuk_benzer": 96.6,
+    "en_yuksek_benzemez": 99.0
+   },
+   "geomorphon, 600 m": {
+    "auc": 0.929,
+    "tam_ayrim": false,
+    "en_dusuk_benzer": 59.1,
+    "en_yuksek_benzemez": 64.0
+   },
+   "geomorphon, 3000 m": {
+    "auc": 0.536,
+    "tam_ayrim": false,
+    "en_dusuk_benzer": 55.9,
+    "en_yuksek_benzemez": 73.1
+   }
+  }
+ },
+ "gorunus": {
+  "rastgele 40": {
+   "kare": 40,
+   "yontem": {
+    "puan": {
+     "sira_bagintisi": 0.552,
+     "aralik": [
+      0.277,
+      0.752
+     ],
+     "puanin_ustunlugu": 0.0,
+     "fark_aralik98_75": [
+      0.0,
+      0.0
+     ]
+    },
+    "eğim": {
+     "sira_bagintisi": 0.452,
+     "aralik": [
+      0.186,
+      0.654
+     ],
+     "puanin_ustunlugu": 0.1,
+     "fark_aralik98_75": [
+      -0.139,
+      0.347
+     ],
+     "karar": "ayırt edilemedi"
+    },
+    "yükselti farkı": {
+     "sira_bagintisi": 0.406,
+     "aralik": [
+      0.101,
+      0.648
+     ],
+     "puanin_ustunlugu": 0.146,
+     "fark_aralik98_75": [
+      -0.124,
+      0.47
+     ],
+     "karar": "ayırt edilemedi"
+    },
+    "eğim + yükselti farkı": {
+     "sira_bagintisi": 0.454,
+     "aralik": [
+      0.175,
+      0.667
+     ],
+     "puanin_ustunlugu": 0.098,
+     "fark_aralik98_75": [
+      -0.149,
+      0.372
+     ],
+     "karar": "ayırt edilemedi"
+    },
+    "on ölçü, eşit ağırlık": {
+     "sira_bagintisi": 0.556,
+     "aralik": [
+      0.273,
+      0.761
+     ],
+     "puanin_ustunlugu": -0.004,
+     "fark_aralik98_75": [
+      -0.049,
+      0.039
+     ]
+    },
+    "vadi ağı dışındaki dokuz ölçü": {
+     "sira_bagintisi": 0.535,
+     "aralik": [
+      0.251,
+      0.744
+     ],
+     "puanin_ustunlugu": 0.018,
+     "fark_aralik98_75": [
+      -0.057,
+      0.093
+     ]
+    },
+    "yalnız vadi ağı": {
+     "sira_bagintisi": 0.585,
+     "aralik": [
+      0.327,
+      0.768
+     ],
+     "puanin_ustunlugu": -0.033,
+     "fark_aralik98_75": [
+      -0.138,
+      0.066
+     ]
+    },
+    "geomorphon": {
+     "sira_bagintisi": 0.534,
+     "aralik": [
+      0.256,
+      0.736
+     ],
+     "puanin_ustunlugu": 0.018,
+     "fark_aralik98_75": [
+      -0.194,
+      0.232
+     ],
+     "karar": "ayırt edilemedi"
+    },
+    "geomorphon, Jensen-Shannon": {
+     "sira_bagintisi": 0.557,
+     "aralik": [
+      0.274,
+      0.764
+     ],
+     "puanin_ustunlugu": -0.005,
+     "fark_aralik98_75": [
+      -0.198,
+      0.201
+     ]
+    },
+    "geomorphon, yalnız biçim payları": {
+     "sira_bagintisi": 0.544,
+     "aralik": [
+      0.255,
+      0.751
+     ],
+     "puanin_ustunlugu": 0.008,
+     "fark_aralik98_75": [
+      -0.188,
+      0.224
+     ]
+    },
+    "geomorphon, 600 m": {
+     "sira_bagintisi": 0.587,
+     "aralik": [
+      0.316,
+      0.784
+     ],
+     "puanin_ustunlugu": -0.035,
+     "fark_aralik98_75": [
+      -0.249,
+      0.176
+     ]
+    },
+    "geomorphon, 3000 m": {
+     "sira_bagintisi": 0.534,
+     "aralik": [
+      0.22,
+      0.758
+     ],
+     "puanin_ustunlugu": 0.018,
+     "fark_aralik98_75": [
+      -0.26,
+      0.34
+     ]
+    }
+   }
+  },
+  "ilk 100": {
+   "kare": 100,
+   "yontem": {
+    "puan": {
+     "sira_bagintisi": 0.029,
+     "aralik": [
+      -0.172,
+      0.226
+     ],
+     "puanin_ustunlugu": 0.0,
+     "fark_aralik98_75": [
+      0.0,
+      0.0
+     ]
+    },
+    "eğim": {
+     "sira_bagintisi": 0.251,
+     "aralik": [
+      0.069,
+      0.435
+     ],
+     "puanin_ustunlugu": -0.223,
+     "fark_aralik98_75": [
+      -0.568,
+      0.141
+     ]
+    },
+    "yükselti farkı": {
+     "sira_bagintisi": 0.07,
+     "aralik": [
+      -0.129,
+      0.261
+     ],
+     "puanin_ustunlugu": -0.041,
+     "fark_aralik98_75": [
+      -0.381,
+      0.328
+     ]
+    },
+    "eğim + yükselti farkı": {
+     "sira_bagintisi": 0.062,
+     "aralik": [
+      -0.13,
+      0.261
+     ],
+     "puanin_ustunlugu": -0.034,
+     "fark_aralik98_75": [
+      -0.362,
+      0.288
+     ]
+    },
+    "on ölçü, eşit ağırlık": {
+     "sira_bagintisi": -0.155,
+     "aralik": [
+      -0.353,
+      0.047
+     ],
+     "puanin_ustunlugu": 0.184,
+     "fark_aralik98_75": [
+      -0.003,
+      0.389
+     ]
+    },
+    "vadi ağı dışındaki dokuz ölçü": {
+     "sira_bagintisi": -0.169,
+     "aralik": [
+      -0.352,
+      0.024
+     ],
+     "puanin_ustunlugu": 0.198,
+     "fark_aralik98_75": [
+      0.046,
+      0.344
+     ]
+    },
+    "yalnız vadi ağı": {
+     "sira_bagintisi": 0.207,
+     "aralik": [
+      0.013,
+      0.393
+     ],
+     "puanin_ustunlugu": -0.178,
+     "fark_aralik98_75": [
+      -0.479,
+      0.135
+     ]
+    },
+    "geomorphon": {
+     "sira_bagintisi": 0.212,
+     "aralik": [
+      0.005,
+      0.398
+     ],
+     "puanin_ustunlugu": -0.183,
+     "fark_aralik98_75": [
+      -0.516,
+      0.172
+     ]
+    },
+    "geomorphon, Jensen-Shannon": {
+     "sira_bagintisi": 0.117,
+     "aralik": [
+      -0.092,
+      0.321
+     ],
+     "puanin_ustunlugu": -0.088,
+     "fark_aralik98_75": [
+      -0.471,
+      0.284
+     ]
+    },
+    "geomorphon, yalnız biçim payları": {
+     "sira_bagintisi": 0.054,
+     "aralik": [
+      -0.154,
+      0.262
+     ],
+     "puanin_ustunlugu": -0.025,
+     "fark_aralik98_75": [
+      -0.382,
+      0.325
+     ]
+    },
+    "geomorphon, 600 m": {
+     "sira_bagintisi": 0.31,
+     "aralik": [
+      0.118,
+      0.482
+     ],
+     "puanin_ustunlugu": -0.281,
+     "fark_aralik98_75": [
+      -0.605,
+      0.062
+     ]
+    },
+    "geomorphon, 3000 m": {
+     "sira_bagintisi": 0.359,
+     "aralik": [
+      0.171,
+      0.533
+     ],
+     "puanin_ustunlugu": -0.33,
+     "fark_aralik98_75": [
+      -0.605,
+      -0.053
+     ]
+    }
+   }
+  },
+  "140 karenin hepsi": {
+   "kare": 140,
+   "yontem": {
+    "puan": {
+     "sira_bagintisi": 0.488,
+     "aralik": [
+      0.339,
+      0.624
+     ],
+     "puanin_ustunlugu": 0.0,
+     "fark_aralik98_75": [
+      0.0,
+      0.0
+     ]
+    },
+    "eğim": {
+     "sira_bagintisi": 0.435,
+     "aralik": [
+      0.272,
+      0.572
+     ],
+     "puanin_ustunlugu": 0.053,
+     "fark_aralik98_75": [
+      -0.15,
+      0.273
+     ]
+    },
+    "yükselti farkı": {
+     "sira_bagintisi": 0.327,
+     "aralik": [
+      0.15,
+      0.487
+     ],
+     "puanin_ustunlugu": 0.161,
+     "fark_aralik98_75": [
+      -0.065,
+      0.391
+     ]
+    },
+    "eğim + yükselti farkı": {
+     "sira_bagintisi": 0.325,
+     "aralik": [
+      0.152,
+      0.48
+     ],
+     "puanin_ustunlugu": 0.163,
+     "fark_aralik98_75": [
+      -0.047,
+      0.402
+     ]
+    },
+    "on ölçü, eşit ağırlık": {
+     "sira_bagintisi": 0.411,
+     "aralik": [
+      0.249,
+      0.563
+     ],
+     "puanin_ustunlugu": 0.077,
+     "fark_aralik98_75": [
+      -0.008,
+      0.172
+     ]
+    },
+    "vadi ağı dışındaki dokuz ölçü": {
+     "sira_bagintisi": 0.402,
+     "aralik": [
+      0.241,
+      0.554
+     ],
+     "puanin_ustunlugu": 0.086,
+     "fark_aralik98_75": [
+      0.017,
+      0.17
+     ]
+    },
+    "yalnız vadi ağı": {
+     "sira_bagintisi": 0.599,
+     "aralik": [
+      0.472,
+      0.713
+     ],
+     "puanin_ustunlugu": -0.111,
+     "fark_aralik98_75": [
+      -0.241,
+      0.015
+     ]
+    },
+    "geomorphon": {
+     "sira_bagintisi": 0.509,
+     "aralik": [
+      0.366,
+      0.638
+     ],
+     "puanin_ustunlugu": -0.021,
+     "fark_aralik98_75": [
+      -0.19,
+      0.152
+     ]
+    },
+    "geomorphon, Jensen-Shannon": {
+     "sira_bagintisi": 0.516,
+     "aralik": [
+      0.37,
+      0.646
+     ],
+     "puanin_ustunlugu": -0.028,
+     "fark_aralik98_75": [
+      -0.203,
+      0.145
+     ]
+    },
+    "geomorphon, yalnız biçim payları": {
+     "sira_bagintisi": 0.468,
+     "aralik": [
+      0.311,
+      0.609
+     ],
+     "puanin_ustunlugu": 0.019,
+     "fark_aralik98_75": [
+      -0.154,
+      0.189
+     ]
+    },
+    "geomorphon, 600 m": {
+     "sira_bagintisi": 0.574,
+     "aralik": [
+      0.434,
+      0.689
+     ],
+     "puanin_ustunlugu": -0.086,
+     "fark_aralik98_75": [
+      -0.278,
+      0.09
+     ]
+    },
+    "geomorphon, 3000 m": {
+     "sira_bagintisi": 0.619,
+     "aralik": [
+      0.492,
+      0.727
+     ],
+     "puanin_ustunlugu": -0.132,
+     "fark_aralik98_75": [
+      -0.305,
+      0.037
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,121 @@
+﻿sira,ad,haritali,enlem,dogu_boylami,en_yakin_resmi_ad,puan,kaydirmada_en_az,en_yakin_vadi,guclu,yeni_alan,harita_vadi_km,harita_turu_yasi,claude_0_10,codex_0_10,ikisinde_ust_ceyrek,kor_goz_vadi_0_2,kor_goz_dallanma_0_2,stereo_puani,vadi_agi_km,derinlik_m,aralik_m,ortanca_egim
+1,T001,True,-30.70388,251.59386,Lenya (251 km),91.41,84.82,Karlık,True,False,8.6,"Single Valley, Mid Noachian",5.0,6.5,True,2,2,,38.3,75,3115,5.18
+2,T002,True,-0.07086,99.0361,Amenthes Planum (457 km),90.63,81.24,Damsa,True,False,11.4,"Single Valley, Noachian; Valley Network, Mid Noachian",3.5,3.5,False,2,0,,30.2,42,4492,3.93
+3,T003,True,-35.78933,128.15103,Gasa (60 km),90.06,78.2,Göreme,True,False,18.3,"Valley Network, Er. Noachian",1.0,3.5,False,0,0,,43.2,27,3512,3.15
+4,T004,True,-23.6457,128.38419,Müller (127 km),89.72,78.23,Göreme,True,False,20.5,"Valley Network, Mid Noachian",3.0,4.5,False,1,1,,30.6,26,4239,2.93
+5,T005,True,-39.88337,267.9048,Warrego Valles (116 km),89.61,79.91,Damsa,True,False,15.1,"Valley Network, Er. Noachian",4.0,6.0,True,2,2,,31.4,48,4718,4.6
+6,T006,True,-27.46104,130.71991,Müller (182 km),89.55,86.79,Göreme,True,False,15.8,"Single Valley, Er. Noachian; Valley Network, Er. Noachian",2.5,2.0,False,2,0,,34.7,24,4973,3.14
+7,T007,True,-0.35428,123.881,Nen Valles (76 km),89.49,86.25,Göreme,True,False,10.3,"Valley Network, Mid Noachian",1.5,2.0,False,0,0,,41.2,23,4989,3.31
+8,T008,True,-14.18761,60.89971,Liris Valles (267 km),89.49,86.08,Damsa,True,False,24.8,"Valley Network, E-M Noac.",1.5,3.5,False,1,0,,48.8,44,4056,4.15
+9,T009,True,-26.32698,137.94533,Soffen (220 km),89.43,82.89,Göreme,True,False,10.7,"Valley Network, E-M Noac.",1.5,2.5,False,1,0,,29.0,24,5842,3.61
+10,T010,True,-19.55174,350.66138,Peta (102 km),89.43,84.38,Damsa,True,False,14.4,"Valley Network, Mid Noachian",3.0,6.0,False,2,1,,41.2,42,4244,3.96
+11,T011,True,-0.496,101.5762,Amenthes Planum (346 km),89.19,81.05,Damsa,True,False,11.8,"Valley Network, Mid Noachian",2.5,3.5,False,1,0,,27.6,46,4876,5.32
+12,T012,True,-30.28414,344.26677,Shatskiy (130 km),89.07,81.81,Ihlara,True,False,18.1,"Single Valley, Mid Noachian",2.5,3.5,False,2,0,,29.9,38,6437,2.16
+13,T013,True,-11.93139,185.54694,Memnonia Sulci (294 km),88.94,82.95,Damsa,True,False,17.5,"Valley Network, Er. Noachian",3.5,4.5,False,2,1,86.7,34.7,36,3758,4.15
+14,T014,True,-19.83542,77.90233,Saheki (287 km),88.89,83.34,Göreme,True,False,23.7,"Valley Network, Er. Noachian",3.5,4.0,False,2,1,,33.5,30,4495,2.87
+15,T015,True,-10.37772,82.53894,Jarry-Desloges (97 km),88.71,84.45,Damsa,True,False,19.8,"Valley Network, Er. Noachian",5.0,5.0,True,2,2,,49.7,42,4255,4.2
+16,T016,True,-5.71781,90.35606,Briault (256 km),88.69,87.07,Göreme,True,False,19.5,"Valley Network, Noachian",4.0,5.0,True,2,2,,56.9,24,4041,3.37
+17,T017,True,3.31947,109.48765,Amenthes Rupes (128 km),88.65,78.78,Damsa,True,False,12.4,"Single Valley, Er. Noachian",1.5,2.0,False,0,0,,38.2,40,4085,3.73
+18,T018,True,-34.51765,271.1965,Coracis Fossae (392 km),88.6,77.67,Damsa,True,False,11.4,"Single Valley, Noachian",1.5,2.5,False,1,0,,40.5,41,4150,4.77
+19,T019,True,-25.90606,357.59207,Bashkaus Valles (48 km),88.51,83.13,Göreme,True,False,14.8,"Valley Network, Noachian",1.0,1.5,False,0,0,,35.6,24,5802,3.03
+20,T020,True,6.14302,31.67597,Naktong Vallis (126 km),88.45,82.99,Damsa,True,False,8.6,"Valley Network, Mid Noachian",4.0,3.5,False,1,1,,38.9,40,5354,4.2
+21,T021,True,-7.27126,131.26625,Knobel (127 km),88.45,83.89,Damsa,True,False,11.6,"Valley Network, Mid Noachian",4.5,6.0,True,,,,29.8,49,5109,4.25
+22,T022,True,-6.0013,94.46571,Briault (367 km),88.44,83.75,Damsa,True,False,9.6,"Valley Network, Noachian",4.0,5.5,True,,,,39.8,48,4055,4.79
+23,T023,True,-5.15085,120.6831,Licus Vallis (358 km),88.39,84.68,Damsa,True,False,21.2,"Valley Network, Mid Noachian",4.0,4.5,False,,,,53.5,43,3917,4.23
+24,T024,True,-36.77671,147.75836,Martz (204 km),88.3,67.28,Ihlara,True,False,6.9,"Valley Network, Er. Noachian",1.0,0.5,False,,,,25.6,38,6632,1.97
+25,T025,True,-2.04945,116.11921,Escalante (140 km),88.28,82.0,Damsa,True,False,5.8,"Valley Network, Mid Noachian",3.0,5.5,False,,,,33.3,39,4217,3.75
+26,T026,True,-11.22325,193.75224,Picardi (437 km),88.26,82.74,Göreme,True,False,15.6,"Valley Network, Mid Noachian",2.0,4.0,False,,,,28.5,27,4239,3.42
+27,T027,True,-1.19919,100.44791,Amenthes Planum (424 km),88.23,80.4,Damsa,True,False,12.5,"Single Valley, Mid Noachian",4.0,6.0,True,,,,30.0,52,4809,4.9
+28,T028,True,-35.50417,228.07378,Selevac (119 km),88.23,63.92,Göreme,True,False,11.1,"Valley Network, Er. Noachian",2.0,2.5,False,,,,28.1,26,5244,3.39
+29,T029,True,-8.39941,126.92995,Licus Vallis (319 km),88.19,79.84,Göreme,True,False,10.0,"Valley Network, Mid Noachian",0.5,3.0,False,,,,32.1,25,4737,2.57
+30,T030,True,-10.23657,127.86541,Herschel (278 km),88.11,84.38,Göreme,True,False,17.5,"Valley Network, Mid Noachian",1.5,2.0,False,,,,31.1,23,4706,2.89
+31,T031,True,1.48253,120.63792,Nen Valles (153 km),87.96,81.96,Damsa,True,False,15.0,"Valley Network, Mid Noachian",4.5,4.5,False,,,,53.8,41,4145,4.1
+32,T032,True,-2.75262,131.45706,Robert Sharp (143 km),87.88,80.92,Damsa,True,False,9.5,"Valley Network, Mid Noachian",3.0,4.0,False,,,,29.0,43,5336,4.97
+33,T033,True,-22.09208,349.85533,Paraná Valles (68 km),87.87,84.31,Damsa,True,False,19.5,"Valley Network, Noachian",3.5,4.5,False,,,,47.6,48,3875,4.31
+34,T034,True,-11.7894,346.97145,Ubud (315 km),87.85,82.22,Damsa,True,False,17.3,"Valley Network, Mid Noachian",4.5,5.5,True,,,,42.6,42,4056,5.24
+35,T035,True,-7.97443,131.07202,Knobel (156 km),87.82,82.45,Damsa,True,False,19.2,"Valley Network, Mid Noachian",4.0,6.0,True,,,,38.4,44,4718,4.75
+36,T036,True,19.12685,75.95759,Angelica (62 km),87.8,80.92,Damsa,True,False,10.3,"Valley Network, Hesp. Noac.",2.5,3.5,False,,,78.2,28.8,36,5565,4.38
+37,T037,True,-41.43621,151.70969,Roseau (53 km),87.78,71.8,Göreme,True,False,15.5,"Valley Network, Mid Noachian",2.0,4.5,False,,,,32.7,21,5406,3.15
+38,T038,True,-9.81143,141.77631,Wien (126 km),87.77,73.44,Damsa,True,False,12.0,"Valley Network, Mid Noachian",3.0,3.5,False,,,85.8,28.6,41,3557,4.77
+39,T039,True,-20.96388,345.55437,Kimry (115 km),87.72,85.15,Damsa,True,False,18.5,"Valley Network, Noachian",4.5,6.5,True,,,,41.5,40,3956,4.13
+40,T040,True,-41.71424,217.42197,Bunnik (217 km),87.69,84.93,Damsa,True,False,9.6,"Single Valley, Er. Noachian",3.0,4.5,False,,,,40.8,36,5293,3.87
+41,T041,True,-6.98796,102.52198,Cerberus Dorsa (431 km),87.69,79.48,Göreme,True,False,28.7,"Valley Network, Mid Noachian",1.0,2.0,False,,,,41.8,20,4798,3.25
+42,T042,True,-4.16428,208.5578,Minio Vallis (19 km),87.67,79.39,Karlık,True,False,15.2,"Valley Network, Noachian",3.5,5.5,False,,,,29.7,75,3929,6.79
+43,T043,True,-27.59644,142.00671,Soffen (237 km),87.65,85.96,Damsa,True,False,7.8,"Valley Network, Mid Noachian",1.5,3.0,False,,,,32.2,47,3688,4.06
+44,T044,True,-29.43387,126.32607,Müller (234 km),87.6,81.44,Göreme,True,False,13.9,"Single Valley, Mid Noachian",1.5,2.0,False,,,,31.1,26,4404,3.0
+45,T045,True,-16.44453,181.25485,New Plymouth (309 km),87.59,60.78,Göreme,True,False,7.9,"Single Valley, Er. Noachian",1.5,2.5,False,,,,33.9,27,4757,4.1
+46,T046,True,-37.34198,225.18698,Langtang (71 km),87.58,72.34,Göreme,True,False,10.8,"Single Valley, Er. Noachian",1.5,3.0,False,,,,27.9,27,4287,3.09
+47,T047,True,-1.0574,85.3437,Bradbury (217 km),87.52,82.74,Damsa,True,False,10.1,"Valley Network, Noachian",4.0,5.5,True,,,,29.8,43,5196,3.78
+48,T048,True,-1.05746,104.11625,Amenthes Planum (285 km),87.44,86.25,Ihlara,True,False,9.0,"Valley Network, Mid Noachian",2.5,2.5,False,,,,35.6,36,5964,1.92
+49,T049,True,-37.3433,273.22777,Coracis Fossae (295 km),87.44,84.44,Ihlara,True,False,10.3,"Valley Network, Noachian",2.0,4.0,False,,,,30.4,31,6517,2.25
+50,T050,True,-29.859,85.15202,Salkhad (75 km),87.28,79.16,Göreme,True,False,7.2,"Single Valley, Mid Noachian",3.5,5.5,False,,,,33.2,27,4459,3.1
+51,T051,True,-23.78648,341.76565,Cartago (35 km),87.21,82.27,Ihlara,True,True,7.1,"Valley Network, Noachian",3.0,3.0,False,,,,36.9,37,5872,1.88
+52,T052,True,-8.68284,116.93032,Tagus Valles (184 km),87.19,76.85,Damsa,True,False,10.5,"Valley Network, Mid Noachian",0.5,0.5,False,,,,33.4,43,4396,4.09
+53,T053,True,-6.70454,126.71166,Licus Vallis (218 km),87.05,79.24,Göreme,True,False,12.1,"Valley Network, Mid Noachian",2.0,3.5,False,,,,27.9,26,4176,3.09
+54,T054,True,-46.65905,270.40524,Thaumasia Fossae (87 km),87.03,84.72,Ihlara,True,False,16.7,"Valley Network, Mid Noachian",2.0,3.0,False,,,,29.0,41,5966,2.43
+55,T055,True,-12.91765,156.9361,Boeddicker (339 km),87.03,83.28,Göreme,True,False,13.7,"Valley Network, Mid Noachian",2.0,4.5,False,,,89.7,38.0,26,4798,2.93
+56,T056,True,-34.23518,272.71262,Coracis Fossae (326 km),87.03,76.84,Ihlara,True,False,10.2,"Valley Network, Mid Noachian",2.5,3.5,False,,,,29.1,36,7062,2.0
+57,T057,True,-6.00123,120.82487,Licus Vallis (370 km),87.0,85.77,Damsa,True,False,18.4,"Valley Network, Mid Noachian",4.0,7.0,True,,,,51.7,48,3400,4.33
+58,T058,True,-28.44765,195.37451,Columbus (86 km),86.77,83.5,Damsa,True,False,19.2,"Single Valley, Er. Noachian",3.0,4.0,False,,,,24.2,43,3910,4.3
+59,T059,True,1.90773,89.99847,Libya Montes (108 km),86.76,79.04,Damsa,True,False,9.6,"Long Valley, Noachian",2.0,5.0,False,,,,48.3,46,4320,4.47
+60,T060,True,-35.08078,318.43293,Zongo (79 km),86.6,64.39,Göreme,True,False,7.8,"Single Valley, Mid Noachian",1.0,2.0,False,,,,26.2,24,4227,3.16
+61,T061,True,-3.31947,103.11078,Amenthes Planum (432 km),86.51,77.47,Damsa,True,False,7.5,"Valley Network, Mid Noachian",3.0,3.5,False,,,,50.7,49,4605,4.64
+62,T062,True,-9.81088,198.71538,Picardi (147 km),86.45,84.68,Göreme,True,False,9.9,"Valley Network, Mid Noachian",2.5,4.0,False,,,,40.5,22,4718,3.72
+63,T063,True,-1.34091,114.42382,Escalante (108 km),86.38,80.23,Damsa,True,False,13.9,"Single Valley, Er. Noachian; Valley Network, Er. Noachian",4.0,3.0,False,,,,35.1,42,4115,4.09
+64,T064,True,-37.05987,269.73363,Warrego Valles (296 km),86.38,75.83,Ihlara,True,False,15.5,"Valley Network, Noachian",2.5,2.5,False,,,,28.7,44,5524,1.89
+65,T065,True,-31.2701,281.21666,Voeykov (142 km),86.32,83.95,Damsa,True,False,18.7,"Valley Network, Mid Noachian",4.0,5.5,True,,,,25.8,35,5196,5.18
+66,T066,True,-11.64818,70.91827,Oenotria Plana (393 km),86.21,82.54,Ihlara,True,False,16.9,"Valley Network, E-M Noac.",3.0,4.5,False,,,,30.7,33,5369,1.96
+67,T067,True,-18.1392,96.96736,Auki (141 km),86.17,77.52,Göreme,True,False,9.2,"Valley Network, E. He E. No",1.5,2.0,False,,,,29.5,26,4902,2.63
+68,T068,True,-5.71791,46.1342,Tisia Valles (300 km),86.13,84.41,Damsa,True,False,12.6,"Valley Network, E-M Noac.",1.5,3.5,False,,,,51.5,42,4659,4.05
+69,T069,True,19.12623,304.20532,Vedra Valles (17 km),86.11,84.33,Damsa,True,False,23.1,"Valley Network, Mid Noachian",2.5,2.0,False,,,,33.9,47,5172,4.34
+70,T070,True,-6.1427,114.73588,Tagus Valles (34 km),86.07,81.43,Damsa,True,False,13.0,"Valley Network, Mid Noachian",5.0,4.0,False,,,,29.3,45,4277,4.29
+71,T071,True,-25.33989,139.25011,Soffen (129 km),85.97,78.15,Göreme,True,False,9.3,"Valley Network, E-M Noac.",1.0,2.0,False,,,,30.5,29,4698,3.16
+72,T072,True,-4.873,207.56668,Sabis Vallis (9 km),85.93,83.07,Damsa,True,False,10.1,"Valley Network, Noachian",4.0,5.5,True,,,85.2,31.3,39,5759,3.27
+73,T073,True,-18.28195,142.44609,Soffen (334 km),85.92,78.08,Göreme,True,False,20.0,"Single Valley, Mid Noachian",2.0,2.0,False,,,,30.6,22,4847,3.13
+74,T074,True,1.34088,89.29556,Libya Montes (64 km),85.77,81.58,Karlık,True,False,24.3,"Valley Network, Mid Noachian",5.5,6.5,True,,,,48.8,65,3888,4.3
+75,T075,True,9.38629,312.88477,Esira (39 km),85.56,82.55,Karlık,True,False,15.0,"Long Valley, Mid Noachian",5.5,5.0,True,,,,40.5,76,4271,3.93
+76,T076,True,-57.10662,271.23575,Coblentz (140 km),85.44,85.07,Ihlara,True,False,17.2,"Valley Network, M-L Noac.",3.0,3.5,False,,,,29.6,35,6960,1.52
+77,T077,True,-20.40113,344.38186,Kimry (42 km),85.15,75.61,Damsa,True,False,7.7,"Valley Network, Noachian",4.0,4.5,False,,,,43.7,34,4602,5.1
+78,T078,True,-20.25992,350.50864,Peta (63 km),85.13,81.28,Damsa,True,False,15.4,"Valley Network, Mid Noachian",3.0,4.5,False,,,,44.3,49,4337,4.59
+79,T079,True,-13.90419,156.70535,Hadley (318 km),85.03,80.91,Damsa,True,False,14.3,"Valley Network, Mid Noachian",3.5,3.5,False,,,,44.1,49,4778,4.06
+80,T080,True,-7.83236,92.92772,Briault (229 km),84.96,79.72,Damsa,True,False,10.7,"Valley Network, Er. Noachian",4.0,4.0,False,,,87.6,30.5,42,4115,4.23
+81,T081,True,-12.20988,69.47009,Verlaine (359 km),84.9,80.79,Göreme,True,False,4.2,"Valley Network, E-M Noac.",3.5,2.5,False,,,,29.3,28,4239,2.95
+82,T082,True,-40.44484,273.99065,Istok (276 km),84.8,76.24,Damsa,True,False,9.9,"Single Valley, Noachian",2.0,4.5,False,,,,24.8,37,4492,4.62
+83,T083,True,-32.11495,123.58106,Kandi (83 km),84.59,81.25,Damsa,True,False,17.7,"Single Valley, Er. Noachian; Valley Network, Er. Noachian",2.0,5.5,False,,,,37.8,38,4030,4.71
+84,T084,True,-6.98792,90.85303,Briault (190 km),84.5,81.69,Damsa,True,False,12.9,"Valley Network, Er. Noachian",3.0,3.0,False,,,,53.8,38,4860,4.27
+85,T085,True,-3.88075,92.19547,Briault (390 km),84.39,81.25,Karlık,True,False,11.8,"Single Valley, Noachian",2.5,4.5,False,,,,35.8,59,4265,5.99
+86,T086,True,-21.53074,138.32719,Soffen (190 km),84.39,83.59,Damsa,True,False,17.0,"Valley Network, Er. Noachian",3.0,4.0,False,,,,37.1,43,3448,4.15
+87,T087,True,-22.79991,349.54671,Paraná Valles (43 km),84.37,82.23,Karlık,True,False,17.9,"Valley Network, Noachian",2.0,4.5,False,,,,44.8,62,3661,4.76
+88,T088,True,-32.82484,215.74901,Sirenum Tholus (111 km),84.26,81.68,Damsa,True,False,16.3,"Single Valley, Er. Noachian",3.5,5.5,False,,,,34.6,40,4157,3.67
+89,T089,True,-6.42068,96.11716,Steyr (432 km),84.15,70.93,Damsa,True,False,8.9,"Single Valley, Er. Noachian",2.0,3.5,False,,,,28.1,38,5344,4.9
+90,T090,True,-26.75159,144.07336,Soffen (248 km),83.83,79.13,Göreme,True,False,11.0,"Single Valley, Mid Noachian",2.0,6.0,False,,,,30.8,29,3771,3.29
+91,T091,True,7.97453,311.92822,Esira (104 km),83.74,65.8,Göreme,True,False,6.0,"Long Valley, Mid Noachian",2.0,3.0,False,,,77.8,31.7,25,4902,3.06
+92,T092,True,-1.90767,89.57924,Libya Montes (214 km),83.71,82.57,Damsa,True,False,10.4,"Valley Network, Mid Noachian",2.5,3.5,False,,,,35.3,34,5342,4.48
+93,T093,True,14.0459,309.26199,Cantoura (73 km),83.6,77.67,Ihlara,True,False,17.5,"Valley Network, Mid Noachian",4.0,5.0,True,,,89.2,37.6,37,5079,2.19
+94,T094,True,-20.67911,126.98415,Müller (304 km),82.75,71.07,Göreme,True,False,7.6,"Valley Network, Er. Noachian",1.0,0.5,False,,,,29.0,24,4534,2.95
+95,T095,True,-35.22323,283.80103,Los (9 km),82.52,79.91,Göreme,True,False,11.4,"Valley Network, Mid Noachian",4.0,3.0,False,,,,33.0,27,4909,2.65
+96,T096,True,19.12623,77.15138,Sava Vallis (2 km),81.9,68.87,Göreme,True,False,13.0,"Valley Network, Hesp. Noac.",1.5,2.5,False,,,87.6,32.7,28,4027,3.39
+97,T097,True,-34.93906,202.71068,Naruko (226 km),81.24,77.65,Damsa,True,False,23.3,"Valley Network, Mid Noachian",2.0,3.5,False,,,,35.6,39,4602,3.91
+98,T098,True,-17.15363,63.95786,Harris (323 km),79.96,75.59,Ihlara,True,False,15.9,"Valley Network, Noachian",3.0,4.5,False,,,,32.3,35,5011,2.22
+99,T099,True,1.19917,85.06024,Bradbury (93 km),78.11,70.05,Damsa,True,False,11.3,"Valley Network, Noachian",1.5,2.5,False,,,84.8,25.7,37,4337,4.36
+100,T100,True,-14.32994,329.15598,Alnif (50 km),75.23,73.64,Karlık,True,False,9.1,"Valley Network, E-M Noac.",3.5,5.0,False,,,,27.6,77,4241,5.65
+1,N001,False,6.00123,118.70269,Ehden (133 km),92.04,89.14,Göreme,False,False,0.0,,,,,,,,46.2,25,3942,3.48
+2,N002,False,-35.64837,165.34137,Nqutu (245 km),91.41,90.08,Göreme,False,False,0.0,,,,,,,,35.4,22,4104,3.37
+3,N003,False,-38.18847,82.78114,Njesko (206 km),91.14,84.35,Damsa,False,False,0.0,,,,,,,,30.7,48,5011,4.7
+4,N004,False,-35.64812,268.02412,Warrego Valles (367 km),91.13,85.47,Damsa,False,False,0.0,,,,,,,,36.3,45,5367,4.88
+5,N005,False,-10.65571,149.68889,Aeolis Chaos (216 km),91.09,75.58,Göreme,False,False,1.0,,,,,,,,28.2,25,4387,3.81
+6,N006,False,-36.20726,314.64655,Magadi (106 km),90.62,71.68,Göreme,False,False,0.0,,,,,,,,37.1,24,4492,3.63
+7,N007,False,-24.77387,69.89576,Harris (239 km),90.41,86.2,Damsa,False,False,0.0,,,,,,,,32.2,35,4985,4.41
+8,N008,False,7.27113,105.79646,Amenthes Fossae (212 km),89.52,87.29,Damsa,False,False,0.0,,,,,,,,29.6,40,4415,4.81
+9,N009,False,-25.76586,151.40486,Molesworth (153 km),89.06,82.67,Göreme,False,False,0.0,,,,,,,,36.0,30,4915,3.48
+10,N010,False,-1.34086,129.38622,Licus Vallis (206 km),88.86,83.84,Göreme,False,False,0.0,,,,,,,,46.5,26,4465,3.19
+11,N011,False,1.05743,103.97451,Amenthes Planum (180 km),88.57,80.27,Göreme,False,False,0.0,,,,,,,,30.6,23,5163,3.16
+12,N012,False,-33.52664,161.15837,Cimmeria Tholi (143 km),88.45,64.07,Damsa,False,False,0.0,,,,,,,,26.9,38,4177,4.23
+13,N013,False,33.52781,63.97036,Nilosyrtis Mensae (233 km),88.0,80.21,Göreme,False,False,0.0,,,,,,,,35.3,23,4860,2.88
+14,N014,False,-5.29267,238.4631,Arsia Chasmata (182 km),87.25,85.2,Damsa,False,False,1.9,,,,,,,,31.5,41,4287,5.34
+15,N015,False,-10.79811,199.51213,Marca (145 km),87.08,83.34,Göreme,False,False,0.0,,,,,,,,31.2,25,4176,3.47
+16,N016,False,15.31673,307.82838,Cantoura (39 km),86.87,63.21,Ihlara,False,False,0.0,,,,,,,,28.0,37,4693,2.24
+17,N017,False,44.53837,265.74574,Lowbury (138 km),86.82,85.11,Ihlara,False,False,0.0,,,,,,,,28.0,33,4737,1.86
+18,N018,False,-7.83256,204.49934,Varus Valles (53 km),85.0,77.3,Göreme,False,False,0.0,,,,,,,,31.4,24,4027,3.05
+19,N019,False,-26.18527,200.04546,Longwood (36 km),84.77,83.92,Göreme,False,False,0.0,,,,,,,,28.4,25,4287,3.38
+20,N020,False,-10.51987,335.25719,Morava Valles (183 km),84.6,83.75,Ihlara,False,True,0.0,,,,,,,,28.8,33,4620,1.86

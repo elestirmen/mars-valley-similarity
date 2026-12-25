@@ -1,0 +1,109 @@
+{
+ "auc": 0.742,
+ "sinama": "kaldı",
+ "yorum": "ayıramıyor",
+ "guclu_esik": 73.09734832556394,
+ "orta_esik": 57.290324369953815,
+ "yayginlik": {
+  "Ay oluk": {
+   "n": 249,
+   "ortanca": 55.6,
+   "guclu": {
+    "sayi": 32,
+    "yuzde": 12.9,
+    "aralik": [
+     6.9,
+     23.3
+    ]
+   },
+   "orta": {
+    "sayi": 112,
+    "yuzde": 45.0,
+    "aralik": [
+     34.4,
+     59.7
+    ]
+   }
+  },
+  "Ay adlı": {
+   "n": 89,
+   "ortanca": 52.3,
+   "guclu": {
+    "sayi": 7,
+    "yuzde": 7.9,
+    "aralik": [
+     3.9,
+     15.4
+    ]
+   },
+   "orta": {
+    "sayi": 38,
+    "yuzde": 42.7,
+    "aralik": [
+     32.9,
+     53.1
+    ]
+   }
+  },
+  "Ay rastgele": {
+   "n": 167,
+   "ortanca": 42.7,
+   "guclu": {
+    "sayi": 3,
+    "yuzde": 1.8,
+    "aralik": [
+     0.6,
+     5.1
+    ]
+   },
+   "orta": {
+    "sayi": 28,
+    "yuzde": 16.8,
+    "aralik": [
+     11.9,
+     23.2
+    ]
+   }
+  },
+  "Mars vadili": {
+   "n": 91,
+   "ortanca": 63.1,
+   "guclu": {
+    "sayi": 22,
+    "yuzde": 24.2,
+    "aralik": [
+     16.5,
+     33.9
+    ]
+   },
+   "orta": {
+    "sayi": 54,
+    "yuzde": 59.3,
+    "aralik": [
+     49.1,
+     68.9
+    ]
+   }
+  },
+  "Mars rastgele": {
+   "n": 315,
+   "ortanca": 26.7,
+   "guclu": {
+    "sayi": 5,
+    "yuzde": 1.6,
+    "aralik": [
+     0.7,
+     3.7
+    ]
+   },
+   "orta": {
+    "sayi": 20,
+    "yuzde": 6.3,
+    "aralik": [
+     4.1,
+     9.6
+    ]
+   }
+  }
+ }
+}

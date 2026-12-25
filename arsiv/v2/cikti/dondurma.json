@@ -1,0 +1,25 @@
+{
+ "zaman": "2026-12-23T23:40:50",
+ "sha256": {
+  "puan_tanimi.md": "bfa665bba4bf5a165428c07ff26bf3e46fce44ccd7ecf03663afb7500bd9e68c",
+  "kod/olcum.py": "1c90f5185582a1359d7ade64ac196551677e1a363f7c7864cd23edb00c936e98",
+  "kod/puan.py": "68cdd8ee10e4e99cb3897b11ba76cb9e8e12b68f19f66e4fcbfa6d0ca84cc99e",
+  "kod/kosum.py": "8cdb6d61316e59470a02660f7e2b580faed8f31f0ac0300a191c06ec214001a6",
+  "kod/kraterler.py": "727d6e58fc99c5f7c775ba5810318304df8c4b9b9ff173ead469bef8190973c6",
+  "kod/alanlar.py": "e27b91d9afdf9f3d3d6132dd5001746ac353eaf47b9e5adf6a187e4b2e97a3d5",
+  "kod/veri.py": "27dc577e73f38ea5fc03d2aad6cc03e5b56fc8d928012b8e7c4b0dcd14261fc8",
+  "cikti/puan_parametreleri.json": "e639dac78edea13208c780acb61f43b78c1f5a7ebba95552cde0893119ebbac5",
+  "cikti/etiketler.json": "a2c051d84ccde53a39cbd16c81b12fadbf4a935d050916db19db18babe9d3f90",
+  "cikti/etiket_pencereleri.json": "ead9ac798845ca5c5b6fa3874f4c7a25dac77993b2fe1d5e1bf300d6fd4d3b79"
+ },
+ "mars_aday_sha256": "e91d5172693ffc104dea73e52ac24ccf42f93eae1ba76f858921c61894f7e3e6",
+ "mars_aday_zaman": "2026-12-23T23:45:29",
+ "degisiklik": [
+  {
+   "zaman": "2026-12-25T21:26:35",
+   "dosya": "puan_tanimi.md",
+   "eski": "58d13d156e33204600e1b7a6913ab10d22ed2f779be753c4140f3130e4b57007",
+   "neden": "Yayim icin ifade duzeltmesi, butun sinamalardan sonra: calisma surecine ait sozler cikarildi. Kural, sayi ve tarih degismedi."
+  }
+ ]
+}

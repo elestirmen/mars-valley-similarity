@@ -1,0 +1,9 @@
+You will see two images. The first image shows five reference shaded-relief tiles labelled A to E. The second image shows up to ten numbered shaded-relief tiles. Every tile covers the same ground area, with the same lighting (from the upper left), the same vertical exaggeration and the same resolution.
+
+For every numbered tile, rate how closely the form of its valley network resembles that of the reference tile it resembles most. Consider whether connected valleys exist at all, how wide and how closely spaced they are, how they branch, how sharp the edges between the valleys and the ground around them are, and how much flat ground is left between valleys. Ignore overall brightness, noise and fine surface texture.
+
+Scale, 0 to 10, half points allowed: 0 = no resemblance; 2.5 = slight; 5 = some clearly shared features and some clear differences; 7.5 = strong; 10 = could be part of the same landscape as the reference. Do not assume that any tile must score high or low, and rate each tile on its own, not against the other numbered tiles.
+
+Judge only from the two images. Do not guess where the tiles are, do not open any other file, do not run commands and do not search the web.
+
+Return, for every numbered tile: its number, the score, the letter of the most similar reference, and a reason of at most 12 words.

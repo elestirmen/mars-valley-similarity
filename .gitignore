@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.env
+.env.*
+*.key
+/cikti_makale/
+/veri/*
+!/veri/tarama_kareleri.npz
+!/veri/olcum_onbellegi.zip
+!/veri/hirise_ayrinti_adaylari.json
+!/veri/kiyas/

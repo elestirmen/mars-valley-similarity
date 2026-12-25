@@ -1,0 +1,765 @@
+{
+ "kare": 495,
+ "esik": 73.09734832556394,
+ "kaba_esik": 72.1580434807532,
+ "disarida": {
+  "S023": "modelde boşluk (0.00, 0.00)",
+  "S040": "modelde boşluk (0.95, 0.95)",
+  "S077": "modelde boşluk (0.94, 0.95)",
+  "S099": "modelde boşluk (0.11, 0.42)",
+  "S114": "modelde boşluk (0.92, 0.95)",
+  "S124": "modelde boşluk (0.88, 0.83)",
+  "S170": "modelde boşluk (0.00, 0.20)",
+  "S178": "modelde boşluk (0.96, 0.69)",
+  "S190": "modelde boşluk (0.63, 0.62)",
+  "S202": "modelde boşluk (0.91, 0.96)",
+  "S211": "modelde boşluk (1.00, 0.71)",
+  "S276": "okunamadı: WindowError('Intersection is empty Window(col_off=856, row_off=2000, width=921, height=689) Window(col_off=0, row_off=0,",
+  "S288": "modelde boşluk (0.18, 0.36)",
+  "S322": "modelde boşluk (0.65, 0.62)",
+  "S331": "modelde boşluk (0.14, 0.08)",
+  "S339": "modelde boşluk (0.71, 0.66)",
+  "S342": "modelde boşluk (0.87, 0.90)",
+  "S381": "modelde boşluk (0.00, 0.06)",
+  "S391": "modelde boşluk (0.94, 0.70)",
+  "S413": "modelde boşluk (0.28, 0.33)",
+  "S434": "modelde boşluk (0.85, 0.63)",
+  "S438": "modelde boşluk (0.87, 0.78)",
+  "S439": "modelde boşluk (0.70, 0.48)",
+  "S446": "modelde boşluk (0.91, 0.69)",
+  "S447": "modelde boşluk (0.93, 0.94)",
+  "S449": "modelde boşluk (0.65, 0.60)",
+  "S450": "modelde boşluk (0.99, 0.79)",
+  "S522": "modelde boşluk (0.86, 0.75)",
+  "S524": "modelde boşluk (0.73, 0.61)",
+  "S530": "modelde boşluk (0.67, 0.55)",
+  "S538": "modelde boşluk (0.28, 0.34)",
+  "S539": "modelde boşluk (0.51, 0.50)",
+  "S560": "modelde boşluk (0.23, 0.29)",
+  "S564": "modelde boşluk (0.95, 0.49)",
+  "S584": "modelde boşluk (0.79, 0.79)",
+  "S590": "modelde boşluk (0.74, 0.94)",
+  "S592": "modelde boşluk (0.21, 0.25)",
+  "C019": "modelde boşluk (0.95, 0.98)",
+  "C020": "modelde boşluk (0.83, 0.75)",
+  "C022": "modelde boşluk (0.28, 0.36)",
+  "C037": "modelde boşluk (0.72, 0.49)",
+  "C040": "modelde boşluk (0.22, 0.41)",
+  "C061": "modelde boşluk (0.02, 0.04)",
+  "C062": "okunamadı: WindowError('Intersection is empty Window(col_off=856, row_off=2000, width=921, height=689) Window(col_off=0, row_off=0,",
+  "C065": "modelde boşluk (0.92, 0.97)",
+  "C070": "modelde boşluk (0.84, 0.67)",
+  "C084": "modelde boşluk (0.71, 0.66)"
+ },
+ "A_MESAda_geçenlerin_stereoda_geçme_payı": {
+  "yuzde": 59.5,
+  "aralik": [
+   52.7,
+   66.0
+  ],
+  "n": 260,
+  "gecen": 179
+ },
+ "A_taramada_geçenlerin_stereoda_geçme_payı": {
+  "yuzde": 54.0,
+  "aralik": [
+   48.1,
+   59.9
+  ],
+  "n": 315,
+  "gecen": 200
+ },
+ "A_taramada_geçenlerin_36m_MESAda_geçme_payı": {
+  "yuzde": 75.9,
+  "aralik": [
+   70.2,
+   80.8
+  ],
+  "n": 315,
+  "gecen": 260
+ },
+ "B_MESAda_geçenlerin_stereoda_geçme_payı": {
+  "yuzde": 50.6,
+  "aralik": [
+   44.0,
+   57.2
+  ],
+  "n": 260,
+  "gecen": 158
+ },
+ "B_MESAda_geçenlerin_aynı_yumuşatmayla_MESAda_geçme_payı": {
+  "yuzde": 58.1,
+  "aralik": [
+   51.5,
+   64.7
+  ],
+  "n": 260,
+  "gecen": 178
+ },
+ "B_aynı_yumuşatmayla_MESAda_geçenlerin_stereoda_geçme_payı": {
+  "yuzde": 68.4,
+  "aralik": [
+   60.3,
+   75.6
+  ],
+  "n": 192,
+  "gecen": 144
+ },
+ "katmanlar": {
+  "85+": {
+   "stereo": {
+    "n": 45,
+    "gecen": 41,
+    "yuzde": 91.1,
+    "aralik": [
+     79.3,
+     96.5
+    ]
+   },
+   "mesa": {
+    "n": 45,
+    "gecen": 44,
+    "yuzde": 97.8,
+    "aralik": [
+     88.4,
+     99.6
+    ]
+   },
+   "fark_çeyrekler": [
+    -6.9,
+    -3.8,
+    0.2
+   ]
+  },
+  "80-85": {
+   "stereo": {
+    "n": 100,
+    "gecen": 82,
+    "yuzde": 82.0,
+    "aralik": [
+     73.3,
+     88.3
+    ]
+   },
+   "mesa": {
+    "n": 100,
+    "gecen": 98,
+    "yuzde": 98.0,
+    "aralik": [
+     93.0,
+     99.4
+    ]
+   },
+   "fark_çeyrekler": [
+    -4.9,
+    -1.8,
+    1.4
+   ]
+  },
+  "eşik-80": {
+   "stereo": {
+    "n": 170,
+    "gecen": 77,
+    "yuzde": 45.3,
+    "aralik": [
+     38.0,
+     52.8
+    ]
+   },
+   "mesa": {
+    "n": 170,
+    "gecen": 118,
+    "yuzde": 69.4,
+    "aralik": [
+     62.1,
+     75.8
+    ]
+   },
+   "fark_çeyrekler": [
+    -6.7,
+    -1.9,
+    2.6
+   ]
+  },
+  "60-eşik": {
+   "stereo": {
+    "n": 80,
+    "gecen": 7,
+    "yuzde": 8.8,
+    "aralik": [
+     4.3,
+     17.0
+    ]
+   },
+   "mesa": {
+    "n": 80,
+    "gecen": 1,
+    "yuzde": 1.2,
+    "aralik": [
+     0.2,
+     6.7
+    ]
+   },
+   "fark_çeyrekler": [
+    -5.4,
+    -0.8,
+    3.6
+   ]
+  },
+  "45-60": {
+   "stereo": {
+    "n": 60,
+    "gecen": 0,
+    "yuzde": 0.0,
+    "aralik": [
+     -0.0,
+     6.0
+    ]
+   },
+   "mesa": {
+    "n": 60,
+    "gecen": 0,
+    "yuzde": 0.0,
+    "aralik": [
+     -0.0,
+     6.0
+    ]
+   },
+   "fark_çeyrekler": [
+    -2.3,
+    1.9,
+    5.9
+   ]
+  },
+  "<45": {
+   "stereo": {
+    "n": 40,
+    "gecen": 0,
+    "yuzde": 0.0,
+    "aralik": [
+     -0.0,
+     8.8
+    ]
+   },
+   "mesa": {
+    "n": 40,
+    "gecen": 0,
+    "yuzde": 0.0,
+    "aralik": [
+     -0.0,
+     8.8
+    ]
+   },
+   "fark_çeyrekler": [
+    0.2,
+    2.7,
+    9.4
+   ]
+  }
+ },
+ "MESA_puanına_göre": {
+  "eşik-80": {
+   "stereo": {
+    "n": 129,
+    "gecen": 69,
+    "yuzde": 53.5,
+    "aralik": [
+     44.9,
+     61.9
+    ]
+   },
+   "fark_çeyrekler": [
+    -8.1,
+    -3.0,
+    2.0
+   ]
+  },
+  "80-85": {
+   "stereo": {
+    "n": 92,
+    "gecen": 74,
+    "yuzde": 80.4,
+    "aralik": [
+     71.2,
+     87.3
+    ]
+   },
+   "fark_çeyrekler": [
+    -6.3,
+    -2.0,
+    1.0
+   ]
+  },
+  "85+": {
+   "stereo": {
+    "n": 40,
+    "gecen": 36,
+    "yuzde": 90.0,
+    "aralik": [
+     76.9,
+     96.0
+    ]
+   },
+   "fark_çeyrekler": [
+    -8.8,
+    -3.7,
+    0.0
+   ]
+  }
+ },
+ "ilk100_için_MESA_85_üstü": {
+  "eşiği_geçen": {
+   "n": 40,
+   "gecen": 36,
+   "yuzde": 90.0,
+   "aralik": [
+    76.9,
+    96.0
+   ]
+  },
+  "stereoda_da_85_üstü": {
+   "n": 40,
+   "gecen": 15,
+   "yuzde": 37.5,
+   "aralik": [
+    24.2,
+    53.0
+   ]
+  },
+  "eşiği_geçen_B": {
+   "n": 40,
+   "gecen": 31,
+   "yuzde": 77.5,
+   "aralik": [
+    62.5,
+    87.7
+   ]
+  },
+  "eşiği_geçen_B_MESA": {
+   "n": 40,
+   "gecen": 37,
+   "yuzde": 92.5,
+   "aralik": [
+    80.1,
+    97.4
+   ]
+  },
+  "stereo_puanı_çeyrekler": [
+   78.5,
+   83.3,
+   86.8
+  ],
+  "haritalı": {
+   "eşiği_geçen": {
+    "n": 15,
+    "gecen": 14,
+    "yuzde": 93.3,
+    "aralik": [
+     70.2,
+     98.8
+    ]
+   },
+   "fark_çeyrekler": [
+    -7.4,
+    -2.3,
+    0.8
+   ]
+  }
+ },
+ "yaygınlık": {
+  "tarama_yuzde": 1.88,
+  "MESA_36m": {
+   "yuzde": 1.5,
+   "aralik": [
+    1.5,
+    6.4
+   ],
+   "n": 495,
+   "gecen": 261
+  },
+  "stereo": {
+   "yuzde": 1.5,
+   "aralik": [
+    1.4,
+    6.4
+   ],
+   "n": 495,
+   "gecen": 207
+  },
+  "stereoda_geçip_MESAda_geçmeyen": {
+   "yuzde": 0.6,
+   "aralik": [
+    0.6,
+    5.6
+   ],
+   "n": 495,
+   "gecen": 28
+  }
+ },
+ "sıra_bağıntısı": {
+  "eşiği_geçenler": 0.522,
+  "eşiği_geçenler_aralık": [
+   0.44,
+   0.6
+  ],
+  "bütün_örnek": 0.786,
+  "bütün_kareler_ağırlıklı": 0.754
+ },
+ "duyarlılık_A": {
+  "süzgeçsiz": {
+   "yuzde": 62.0,
+   "aralik": [
+    55.1,
+    68.4
+   ],
+   "n": 260,
+   "gecen": 184
+  },
+  "dört_vadi": {
+   "yuzde": 58.6,
+   "aralik": [
+    51.6,
+    65.5
+   ],
+   "n": 240,
+   "gecen": 164
+  },
+  "en_gürültülü_çeyrek_yok": {
+   "yuzde": 62.6,
+   "aralik": [
+    54.7,
+    69.8
+   ],
+   "n": 198,
+   "gecen": 143
+  },
+  "haritalı": {
+   "yuzde": 78.4,
+   "aralik": [
+    65.0,
+    87.7
+   ],
+   "n": 72,
+   "gecen": 61
+  },
+  "haritasız": {
+   "yuzde": 53.4,
+   "aralik": [
+    45.6,
+    61.0
+   ],
+   "n": 188,
+   "gecen": 118
+  }
+ },
+ "iki_stereo_model": {
+  "kare": 76,
+  "stereo_geçme": 61.2,
+  "ikisi_de_geçen": 34,
+  "birine_göre_geçenin_öbüründe_geçmesi": {
+   "stereo_stereo": 73.1,
+   "MESA_stereo": 75.7
+  },
+  "fark_ortanca_mutlak": {
+   "stereo_stereo": 3.1,
+   "MESA_stereo": 3.4
+  },
+  "sıra_bağıntısı": {
+   "stereo_stereo": 0.471,
+   "MESA_stereo": [
+    0.47,
+    0.494
+   ]
+  }
+ },
+ "ölçüler_eşiği_geçenlerde": {
+  "vadi_agi": {
+   "mesa_ortanca": 24.421,
+   "stereo_ortanca": 21.639,
+   "sapma": -0.05,
+   "dağılım": 0.17,
+   "sıra": 0.709,
+   "puan_etkisi": -2.3,
+   "puan_etkisi_mutlak": 4.1,
+   "çiftte_dağılım": {
+    "MESA_stereo": 0.21,
+    "stereo_stereo": 0.14
+   },
+   "MESA_payı": 0.78
+  },
+  "yardang": {
+   "mesa_ortanca": 0.004,
+   "stereo_ortanca": 0.005,
+   "sapma": 0.0,
+   "dağılım": 0.12,
+   "sıra": 0.571,
+   "puan_etkisi": -0.8,
+   "puan_etkisi_mutlak": 1.3,
+   "çiftte_dağılım": {
+    "MESA_stereo": 0.1,
+    "stereo_stereo": 0.13
+   },
+   "MESA_payı": 0.2
+  },
+  "vadi_derinlik": {
+   "mesa_ortanca": 32.921,
+   "stereo_ortanca": 33.263,
+   "sapma": 0.01,
+   "dağılım": 0.2,
+   "sıra": 0.894,
+   "puan_etkisi": -0.4,
+   "puan_etkisi_mutlak": 1.2,
+   "çiftte_dağılım": {
+    "MESA_stereo": 0.22,
+    "stereo_stereo": 0.13
+   },
+   "MESA_payı": 0.82
+  },
+  "plato_orani": {
+   "mesa_ortanca": 0.264,
+   "stereo_ortanca": 0.276,
+   "sapma": 0.05,
+   "dağılım": 0.25,
+   "sıra": 0.828,
+   "puan_etkisi": -0.3,
+   "puan_etkisi_mutlak": 1.2,
+   "çiftte_dağılım": {
+    "MESA_stereo": 0.22,
+    "stereo_stereo": 0.16
+   },
+   "MESA_payı": 0.76
+  },
+  "duzluk_konumu": {
+   "mesa_ortanca": 0.159,
+   "stereo_ortanca": 0.167,
+   "sapma": 0.02,
+   "dağılım": 0.18,
+   "sıra": 0.872,
+   "puan_etkisi": -0.2,
+   "puan_etkisi_mutlak": 1.2,
+   "çiftte_dağılım": {
+    "MESA_stereo": 0.16,
+    "stereo_stereo": 0.13
+   },
+   "MESA_payı": 0.69
+  },
+  "vadi_aralik": {
+   "mesa_ortanca": 4581.787,
+   "stereo_ortanca": 4163.524,
+   "sapma": -0.1,
+   "dağılım": 0.17,
+   "sıra": 0.821,
+   "puan_etkisi": -0.2,
+   "puan_etkisi_mutlak": 0.6,
+   "çiftte_dağılım": {
+    "MESA_stereo": 0.13,
+    "stereo_stereo": 0.07
+   },
+   "MESA_payı": 0.84
+  },
+  "yerel_fark": {
+   "mesa_ortanca": 56.652,
+   "stereo_ortanca": 60.358,
+   "sapma": 0.04,
+   "dağılım": 0.06,
+   "sıra": 0.966,
+   "puan_etkisi": 0.1,
+   "puan_etkisi_mutlak": 0.4,
+   "çiftte_dağılım": {
+    "MESA_stereo": 0.06,
+    "stereo_stereo": 0.03
+   },
+   "MESA_payı": 0.83
+  },
+  "egim_p50": {
+   "mesa_ortanca": 3.338,
+   "stereo_ortanca": 3.573,
+   "sapma": 0.05,
+   "dağılım": 0.08,
+   "sıra": 0.961,
+   "puan_etkisi": 0.1,
+   "puan_etkisi_mutlak": 0.3,
+   "çiftte_dağılım": {
+    "MESA_stereo": 0.06,
+    "stereo_stereo": 0.04
+   },
+   "MESA_payı": 0.8
+  },
+  "vadi_yogunluk": {
+   "mesa_ortanca": 0.898,
+   "stereo_ortanca": 0.933,
+   "sapma": 0.03,
+   "dağılım": 0.11,
+   "sıra": 0.82,
+   "puan_etkisi": -0.1,
+   "puan_etkisi_mutlak": 0.3,
+   "çiftte_dağılım": {
+    "MESA_stereo": 0.12,
+    "stereo_stereo": 0.08
+   },
+   "MESA_payı": 0.75
+  },
+  "egim_p90": {
+   "mesa_ortanca": 8.521,
+   "stereo_ortanca": 8.935,
+   "sapma": 0.03,
+   "dağılım": 0.05,
+   "sıra": 0.97,
+   "puan_etkisi": 0.1,
+   "puan_etkisi_mutlak": 0.2,
+   "çiftte_dağılım": {
+    "MESA_stereo": 0.04,
+    "stereo_stereo": 0.02
+   },
+   "MESA_payı": 0.86
+  }
+ },
+ "liste": [
+  {
+   "ad": "T013",
+   "mesa": [
+    88.94
+   ],
+   "stereo": [
+    86.72
+   ],
+   "stereo_k": [
+    81.11
+   ],
+   "pencere_dolu": 1.0,
+   "arsiv": 0
+  },
+  {
+   "ad": "T036",
+   "mesa": [
+    88.84
+   ],
+   "stereo": [
+    78.23
+   ],
+   "stereo_k": [
+    77.44
+   ],
+   "pencere_dolu": 0.777,
+   "arsiv": 0
+  },
+  {
+   "ad": "T038",
+   "mesa": [
+    89.74
+   ],
+   "stereo": [
+    85.75
+   ],
+   "stereo_k": [
+    76.92
+   ],
+   "pencere_dolu": 0.687,
+   "arsiv": 0
+  },
+  {
+   "ad": "T055",
+   "mesa": [
+    89.77
+   ],
+   "stereo": [
+    89.71
+   ],
+   "stereo_k": [
+    88.8
+   ],
+   "pencere_dolu": 0.53,
+   "arsiv": 0
+  },
+  {
+   "ad": "T072",
+   "mesa": [
+    88.43,
+    88.13
+   ],
+   "stereo": [
+    85.93,
+    84.55
+   ],
+   "stereo_k": [
+    73.26,
+    75.78
+   ],
+   "pencere_dolu": 0.595,
+   "arsiv": 2
+  },
+  {
+   "ad": "T080",
+   "mesa": [
+    87.2
+   ],
+   "stereo": [
+    87.59
+   ],
+   "stereo_k": [
+    85.11
+   ],
+   "pencere_dolu": 0.724,
+   "arsiv": 0
+  },
+  {
+   "ad": "T091",
+   "mesa": [
+    86.4
+   ],
+   "stereo": [
+    77.76
+   ],
+   "stereo_k": [
+    73.99
+   ],
+   "pencere_dolu": 0.756,
+   "arsiv": 0
+  },
+  {
+   "ad": "T093",
+   "mesa": [
+    88.26
+   ],
+   "stereo": [
+    89.19
+   ],
+   "stereo_k": [
+    89.61
+   ],
+   "pencere_dolu": 1.0,
+   "arsiv": 1
+  },
+  {
+   "ad": "T096",
+   "mesa": [
+    90.4,
+    90.39
+   ],
+   "stereo": [
+    88.71,
+    86.54
+   ],
+   "stereo_k": [
+    87.49,
+    84.81
+   ],
+   "pencere_dolu": 1.0,
+   "arsiv": 0
+  },
+  {
+   "ad": "T099",
+   "mesa": [
+    87.4
+   ],
+   "stereo": [
+    84.85
+   ],
+   "stereo_k": [
+    82.96
+   ],
+   "pencere_dolu": 0.703,
+   "arsiv": 0
+  }
+ ]
+}

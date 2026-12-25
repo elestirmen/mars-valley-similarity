@@ -1,0 +1,150 @@
+{
+ "gecti": true,
+ "dunya": true,
+ "auc": 0.774977,
+ "ilk100_vadili": 94,
+ "taranan": 916900,
+ "guclu": 73.09734832556394,
+ "orta": 57.290324369953815,
+ "disarida": {
+  "Göreme": 73.09734832556394,
+  "Damsa": 74.62129652937686,
+  "Karlık": 73.82201334449172,
+  "Soğanlı": 75.20029797611694,
+  "Ihlara": 78.85212403893566
+ },
+ "yer": {
+  "Konya Ovası": {
+   "beklenti": "düşük",
+   "merkez": 13.045680733679244,
+   "ortanca": 12.990866069025659,
+   "en_yakin": "Ihlara"
+  },
+  "Büyük Kanyon": {
+   "beklenti": "düşük",
+   "merkez": 50.202620832535096,
+   "ortanca": 50.55618844441418,
+   "en_yakin": "Karlık"
+  },
+  "Erciyes yamacı": {
+   "beklenti": "düşük",
+   "merkez": 54.48211021704685,
+   "ortanca": 54.48211021704685,
+   "en_yakin": "Damsa"
+  },
+  "Bandelier": {
+   "beklenti": "ara",
+   "merkez": 42.726743951096324,
+   "ortanca": 46.540839181634766,
+   "en_yakin": "Göreme"
+  },
+  "Lut yardangları": {
+   "beklenti": "ek sınama: düşük",
+   "merkez": 43.612748691425004,
+   "ortanca": 43.612748691425004,
+   "en_yakin": "Göreme"
+  },
+  "Koramaz vadisi (Gesi)": {
+   "beklenti": "yüksek",
+   "merkez": 65.38640415284414,
+   "ortanca": 65.33077487213951,
+   "en_yakin": "Göreme"
+  },
+  "Owens Boğazı (Bishop tüfü)": {
+   "beklenti": "yüksek",
+   "merkez": 60.344600358959134,
+   "ortanca": 57.928739577128454,
+   "en_yakin": "Göreme"
+  },
+  "Harran Ovası": {
+   "beklenti": "düşük",
+   "merkez": 13.350091685113128,
+   "ortanca": 13.350091685113128,
+   "en_yakin": "Ihlara"
+  },
+  "Aladağlar": {
+   "beklenti": "düşük",
+   "merkez": 48.34098649175427,
+   "ortanca": 48.34098649175427,
+   "en_yakin": "Karlık"
+  },
+  "Hasandağı yamacı": {
+   "beklenti": "düşük",
+   "merkez": 44.06870917155838,
+   "ortanca": 44.11110647968391,
+   "en_yakin": "Damsa"
+  },
+  "Borkou yardangları (Çad)": {
+   "beklenti": "düşük",
+   "merkez": 51.53240659051561,
+   "ortanca": 49.55729695330572,
+   "en_yakin": "Göreme"
+  },
+  "Çat vadisi (Nevşehir batısı)": {
+   "beklenti": "ara",
+   "merkez": 64.81069359757478,
+   "ortanca": 64.81069359757478,
+   "en_yakin": "Göreme"
+  },
+  "Norchia, Tuscia tüf vadileri (İtalya)": {
+   "beklenti": "yüksek",
+   "merkez": 63.03227885325591,
+   "ortanca": 63.03227885325591,
+   "en_yakin": "Ihlara"
+  },
+  "Frig Vadisi, Ayazini": {
+   "beklenti": "yüksek",
+   "merkez": 63.81855419677539,
+   "ortanca": 63.81855419677539,
+   "en_yakin": "Göreme"
+  },
+  "Gülşehir": {
+   "beklenti": "yüksek",
+   "merkez": 66.60237217331014,
+   "ortanca": 66.60237217331014,
+   "en_yakin": "Göreme"
+  },
+  "Qaidam yardangları (Çin)": {
+   "beklenti": "düşük",
+   "merkez": 13.62818859170655,
+   "ortanca": 13.726757258795026,
+   "en_yakin": "Ihlara"
+  },
+  "Rub al Khali kumulları": {
+   "beklenti": "düşük",
+   "merkez": 29.296355863515817,
+   "ortanca": 29.296355863515817,
+   "en_yakin": "Ihlara"
+  },
+  "Kaçkar Dağları": {
+   "beklenti": "düşük",
+   "merkez": 50.33554975350925,
+   "ortanca": 50.33554975350925,
+   "en_yakin": "Karlık"
+  },
+  "Süphan Dağı": {
+   "beklenti": "düşük",
+   "merkez": 33.76862917658347,
+   "ortanca": 35.225904972684184,
+   "en_yakin": "Damsa"
+  },
+  "Pitigliano, Tuscia (İtalya)": {
+   "beklenti": "yüksek",
+   "merkez": 66.41212132278554,
+   "ortanca": 66.41212132278554,
+   "en_yakin": "Soğanlı"
+  },
+  "Bolkar Dağları": {
+   "beklenti": "düşük",
+   "merkez": 50.98797449610185,
+   "ortanca": 51.31585507845625,
+   "en_yakin": "Karlık"
+  },
+  "Namib kumulları": {
+   "beklenti": "düşük",
+   "merkez": 56.57121829984211,
+   "ortanca": 57.290324369953815,
+   "en_yakin": "Damsa"
+  }
+ }
+}

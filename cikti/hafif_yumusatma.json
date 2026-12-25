@@ -1,0 +1,549 @@
+{
+ "simdiki": {
+  "esik": 73.1,
+  "kaba_esik": 72.2,
+  "disarida": {
+   "Göreme": 73.1,
+   "Damsa": 74.6,
+   "Karlık": 73.8,
+   "Soğanlı": 75.2,
+   "Ihlara": 78.9
+  },
+  "olcek": [
+   1.227,
+   1.503,
+   1.22,
+   0.655,
+   0.882,
+   0.557,
+   0.144,
+   0.511,
+   0.15,
+   1.795
+  ],
+  "vadi_agi_km": {
+   "Göreme": 34.1,
+   "Damsa": 30.3,
+   "Karlık": 29.8,
+   "Soğanlı": 39.9,
+   "Ihlara": 30.9
+  },
+  "vadi_derinlik_m": {
+   "Göreme": 24.3,
+   "Damsa": 42.0,
+   "Karlık": 71.5,
+   "Soğanlı": 33.2,
+   "Ihlara": 36.7
+  },
+  "egim_p50": {
+   "Göreme": 3.51,
+   "Damsa": 4.35,
+   "Karlık": 5.4,
+   "Soğanlı": 2.23,
+   "Ihlara": 1.9
+  },
+  "dunya_yuksek_en_az": 57.9,
+  "dunya_dusuk_en_cok": 57.3,
+  "mars_sinavi_auc": 0.808,
+  "gecen_kare": 28010,
+  "gecen_yuzde": 1.88,
+  "gecen_haritali": 9742,
+  "elenmis_olup_gecebilecek": 0,
+  "en_yakin_vadi": {
+   "Göreme": 12436,
+   "Damsa": 8485,
+   "Karlık": 1453,
+   "Soğanlı": 275,
+   "Ihlara": 5361
+  },
+  "stereo_payi": {
+   "yuzde": 59.5,
+   "aralik": [
+    52.7,
+    66.0
+   ],
+   "n": 260,
+   "gecen": 179
+  }
+ },
+ "hafif": {
+  "esik": 70.6,
+  "kaba_esik": 70.5,
+  "disarida": {
+   "Göreme": 77.2,
+   "Damsa": 74.7,
+   "Karlık": 70.6,
+   "Soğanlı": 76.2,
+   "Ihlara": 76.5
+  },
+  "olcek": [
+   1.271,
+   1.486,
+   1.24,
+   0.618,
+   0.931,
+   0.516,
+   0.194,
+   0.494,
+   0.15,
+   1.615
+  ],
+  "vadi_agi_km": {
+   "Göreme": 32.8,
+   "Damsa": 30.6,
+   "Karlık": 49.8,
+   "Soğanlı": 43.2,
+   "Ihlara": 30.4
+  },
+  "vadi_derinlik_m": {
+   "Göreme": 30.8,
+   "Damsa": 44.4,
+   "Karlık": 82.9,
+   "Soğanlı": 36.0,
+   "Ihlara": 32.2
+  },
+  "egim_p50": {
+   "Göreme": 4.08,
+   "Damsa": 4.75,
+   "Karlık": 6.3,
+   "Soğanlı": 2.78,
+   "Ihlara": 2.21
+  },
+  "dunya_yuksek_en_az": 62.1,
+  "dunya_dusuk_en_cok": 58.2,
+  "mars_sinavi_auc": 0.81,
+  "gecen_kare": 28010,
+  "gecen_yuzde": 1.88,
+  "gecen_haritali": 9489,
+  "elenmis_olup_gecebilecek": 0,
+  "en_yakin_vadi": {
+   "Göreme": 10382,
+   "Damsa": 7604,
+   "Karlık": 563,
+   "Soğanlı": 180,
+   "Ihlara": 9281
+  },
+  "stereo_payi": {
+   "yuzde": 63.4,
+   "aralik": [
+    56.7,
+    69.7
+   ],
+   "n": 267,
+   "gecen": 189
+  },
+  "simdikiyle": {
+   "puan_farki_eski_gecenlerde": [
+    -6.3,
+    -3.8,
+    -2.0,
+    -0.1,
+    2.9
+   ],
+   "puan_farki_45_ustunde": [
+    -4.5,
+    -3.1,
+    -2.1,
+    -1.0,
+    1.8
+   ],
+   "esige_gore_fark_eski_gecenlerde": [
+    -4.6,
+    -2.1,
+    -0.3,
+    1.6,
+    4.6
+   ],
+   "sira_bagintisi_eski_gecenlerde": 0.783,
+   "ikisinde_de_gecen": 24166,
+   "eskiden_dusen": 3844,
+   "yeni_giren": 3844,
+   "en_yakin_vadi_degisen_yuzde": 25.7,
+   "liste_100_puan": [
+    79.1,
+    82.2,
+    84.1,
+    86.0,
+    88.0
+   ],
+   "liste_100_fark": [
+    -7.5,
+    -4.8,
+    -2.7,
+    -1.1,
+    1.4
+   ],
+   "liste_100_esigi_gecen": [
+    100,
+    100
+   ],
+   "liste_100_sira_bagintisi": 0.364,
+   "yeni_ilk100de_kalan": 20,
+   "ilk_1500_kaba_ortak": 937,
+   "kaba_ilk100_yeni_ilk100de": 37,
+   "kaba_ilk100_yeni_ilk500de": 88,
+   "yerler": {
+    "T001": {
+     "once": 91.4,
+     "sonra": 86.3,
+     "sira": [
+      1,
+      23
+     ]
+    },
+    "T002": {
+     "once": 90.6,
+     "sonra": 86.8,
+     "sira": [
+      2,
+      17
+     ]
+    },
+    "T003": {
+     "once": 90.1,
+     "sonra": 86.0,
+     "sira": [
+      3,
+      25
+     ]
+    },
+    "T072": {
+     "once": 85.9,
+     "sonra": 82.5,
+     "sira": [
+      72,
+      69
+     ]
+    },
+    "T093": {
+     "once": 83.6,
+     "sonra": 80.0,
+     "sira": [
+      93,
+      90
+     ]
+    }
+   }
+  }
+ },
+ "yok": {
+  "esik": 71.4,
+  "kaba_esik": 70.9,
+  "disarida": {
+   "Göreme": 79.3,
+   "Damsa": 80.5,
+   "Karlık": 71.4,
+   "Soğanlı": 79.6,
+   "Ihlara": 74.2
+  },
+  "olcek": [
+   1.319,
+   1.435,
+   1.24,
+   0.706,
+   0.926,
+   0.511,
+   0.195,
+   0.548,
+   0.15,
+   1.449
+  ],
+  "vadi_agi_km": {
+   "Göreme": 33.9,
+   "Damsa": 34.7,
+   "Karlık": 51.5,
+   "Soğanlı": 45.5,
+   "Ihlara": 32.5
+  },
+  "vadi_derinlik_m": {
+   "Göreme": 34.0,
+   "Damsa": 44.2,
+   "Karlık": 86.5,
+   "Soğanlı": 36.5,
+   "Ihlara": 26.7
+  },
+  "egim_p50": {
+   "Göreme": 4.36,
+   "Damsa": 4.91,
+   "Karlık": 6.52,
+   "Soğanlı": 3.02,
+   "Ihlara": 2.41
+  },
+  "dunya_yuksek_en_az": 64.2,
+  "dunya_dusuk_en_cok": 56.6,
+  "mars_sinavi_auc": 0.806,
+  "gecen_kare": 19712,
+  "gecen_yuzde": 1.32,
+  "gecen_haritali": 6932,
+  "elenmis_olup_gecebilecek": 0,
+  "en_yakin_vadi": {
+   "Göreme": 7299,
+   "Damsa": 4592,
+   "Karlık": 348,
+   "Soğanlı": 88,
+   "Ihlara": 7385
+  },
+  "stereo_payi": {
+   "yuzde": 58.5,
+   "aralik": [
+    50.8,
+    65.8
+   ],
+   "n": 208,
+   "gecen": 141
+  },
+  "simdikiyle": {
+   "puan_farki_eski_gecenlerde": [
+    -9.7,
+    -6.5,
+    -4.3,
+    -2.0,
+    1.9
+   ],
+   "puan_farki_45_ustunde": [
+    -7.9,
+    -6.1,
+    -4.6,
+    -2.7,
+    1.5
+   ],
+   "esige_gore_fark_eski_gecenlerde": [
+    -8.4,
+    -5.2,
+    -3.0,
+    -0.7,
+    3.2
+   ],
+   "sira_bagintisi_eski_gecenlerde": 0.706,
+   "ikisinde_de_gecen": 17862,
+   "eskiden_dusen": 10148,
+   "yeni_giren": 1850,
+   "en_yakin_vadi_degisen_yuzde": 49.2,
+   "liste_100_puan": [
+    74.6,
+    79.3,
+    81.1,
+    83.5,
+    86.4
+   ],
+   "liste_100_fark": [
+    -12.9,
+    -7.6,
+    -5.4,
+    -3.2,
+    -0.4
+   ],
+   "liste_100_esigi_gecen": [
+    100,
+    99
+   ],
+   "liste_100_sira_bagintisi": 0.229,
+   "yeni_ilk100de_kalan": 16,
+   "ilk_1500_kaba_ortak": 832,
+   "kaba_ilk100_yeni_ilk100de": 26,
+   "kaba_ilk100_yeni_ilk500de": 79,
+   "yerler": {
+    "T001": {
+     "once": 91.4,
+     "sonra": 82.0,
+     "sira": [
+      1,
+      38
+     ]
+    },
+    "T002": {
+     "once": 90.6,
+     "sonra": 83.1,
+     "sira": [
+      2,
+      29
+     ]
+    },
+    "T003": {
+     "once": 90.1,
+     "sonra": 84.4,
+     "sira": [
+      3,
+      15
+     ]
+    },
+    "T072": {
+     "once": 85.9,
+     "sonra": 79.7,
+     "sira": [
+      72,
+      71
+     ]
+    },
+    "T093": {
+     "once": 83.6,
+     "sonra": 76.6,
+     "sira": [
+      93,
+      89
+     ]
+    }
+   }
+  }
+ },
+ "hafif_olcek_sabit": {
+  "esik": 71.3,
+  "kaba_esik": 71.3,
+  "disarida": {
+   "Göreme": 75.7,
+   "Damsa": 72.6,
+   "Karlık": 71.3,
+   "Soğanlı": 75.0,
+   "Ihlara": 76.1
+  },
+  "olcek": [
+   1.227,
+   1.503,
+   1.22,
+   0.655,
+   0.882,
+   0.557,
+   0.144,
+   0.511,
+   0.15,
+   1.795
+  ],
+  "vadi_agi_km": {
+   "Göreme": 32.8,
+   "Damsa": 30.6,
+   "Karlık": 49.8,
+   "Soğanlı": 43.2,
+   "Ihlara": 30.4
+  },
+  "vadi_derinlik_m": {
+   "Göreme": 30.8,
+   "Damsa": 44.4,
+   "Karlık": 82.9,
+   "Soğanlı": 36.0,
+   "Ihlara": 32.2
+  },
+  "egim_p50": {
+   "Göreme": 4.08,
+   "Damsa": 4.75,
+   "Karlık": 6.3,
+   "Soğanlı": 2.78,
+   "Ihlara": 2.21
+  },
+  "dunya_yuksek_en_az": 60.7,
+  "dunya_dusuk_en_cok": 57.5,
+  "mars_sinavi_auc": 0.807,
+  "gecen_kare": 25417,
+  "gecen_yuzde": 1.71,
+  "gecen_haritali": 8603,
+  "elenmis_olup_gecebilecek": 0,
+  "en_yakin_vadi": {
+   "Göreme": 9041,
+   "Damsa": 7405,
+   "Karlık": 453,
+   "Soğanlı": 216,
+   "Ihlara": 8302
+  },
+  "stereo_payi": {
+   "yuzde": 63.0,
+   "aralik": [
+    56.2,
+    69.4
+   ],
+   "n": 263,
+   "gecen": 186
+  },
+  "simdikiyle": {
+   "puan_farki_eski_gecenlerde": [
+    -6.3,
+    -3.7,
+    -2.0,
+    -0.1,
+    2.7
+   ],
+   "puan_farki_45_ustunde": [
+    -3.8,
+    -2.0,
+    -1.2,
+    -0.2,
+    1.7
+   ],
+   "esige_gore_fark_eski_gecenlerde": [
+    -5.4,
+    -2.9,
+    -1.1,
+    0.8,
+    3.6
+   ],
+   "sira_bagintisi_eski_gecenlerde": 0.779,
+   "ikisinde_de_gecen": 22815,
+   "eskiden_dusen": 5195,
+   "yeni_giren": 2602,
+   "en_yakin_vadi_degisen_yuzde": 24.5,
+   "liste_100_puan": [
+    78.6,
+    81.6,
+    83.8,
+    85.8,
+    87.6
+   ],
+   "liste_100_fark": [
+    -8.0,
+    -4.8,
+    -2.9,
+    -1.1,
+    1.2
+   ],
+   "liste_100_esigi_gecen": [
+    100,
+    100
+   ],
+   "liste_100_sira_bagintisi": 0.402,
+   "yeni_ilk100de_kalan": 18,
+   "ilk_1500_kaba_ortak": 938,
+   "kaba_ilk100_yeni_ilk100de": 39,
+   "kaba_ilk100_yeni_ilk500de": 88,
+   "yerler": {
+    "T001": {
+     "once": 91.4,
+     "sonra": 86.8,
+     "sira": [
+      1,
+      13
+     ]
+    },
+    "T002": {
+     "once": 90.6,
+     "sonra": 86.7,
+     "sira": [
+      2,
+      15
+     ]
+    },
+    "T003": {
+     "once": 90.1,
+     "sonra": 85.3,
+     "sira": [
+      3,
+      29
+     ]
+    },
+    "T072": {
+     "once": 85.9,
+     "sonra": 81.6,
+     "sira": [
+      72,
+      76
+     ]
+    },
+    "T093": {
+     "once": 83.6,
+     "sonra": 80.1,
+     "sira": [
+      93,
+      89
+     ]
+    }
+   }
+  }
+ }
+}
