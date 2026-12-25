@@ -1,0 +1,40 @@
+{
+ "title": "A search of Mars for valleys resembling those of Cappadocia: code, rules, tile scores, samples, ratings and results",
+ "upload_type": "dataset",
+ "access_right": "open",
+ "license": "cc-by-sa-4.0",
+ "language": "eng",
+ "creators": [
+  {
+   "name": "Arık, Ahmet Ertuğrul",
+   "affiliation": "Cappadocia University",
+   "orcid": "0000-0002-7952-4311"
+  }
+ ],
+ "description": "<p>Materials for the study \"How far can a terrain similarity score be trusted? A search of Mars for valleys resembling those of Cappadocia, Türkiye\". They include the similarity scores of 1,802,500 tiles between 60°S and 60°N on Mars, the ranked sites, the samples, ratings and results of the tests, the lunar comparison, the rules written before each test, and the code.</p><p>Data, rules and results are licensed under CC BY-SA 4.0 and the code under the MIT License; see LICENSE, LICENSE-DATA.md and README.md.</p>",
+ "keywords": [
+  "Mars",
+  "terrestrial analogues",
+  "valley networks",
+  "terrain similarity",
+  "Cappadocia",
+  "digital elevation models"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.5281/zenodo.1051038",
+   "relation": "isDerivedFrom",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "10.5281/zenodo.20516852",
+   "relation": "isDerivedFrom",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://github.com/elestirmen/mars-valley-similarity",
+   "relation": "isSupplementTo",
+   "resource_type": "software"
+  }
+ ]
+}
