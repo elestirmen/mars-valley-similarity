@@ -69,7 +69,7 @@ def harf(x, h, dx=0.0, dy=1.02, **k):
 def kaydet(f, n):
     HEDEF.mkdir(parents=True, exist_ok=True)
     f.savefig(HEDEF / f"Figure_{n}.png", dpi=DPI, facecolor="white")
-    if n in (2, 5):                                                    # yalnız çizim içerenler vektör olarak da
+    if n in (2, 5, 7):                                                    # yalnız çizim içerenler vektör olarak da
         f.savefig(HEDEF / f"Figure_{n}.pdf", facecolor="white")
     plt.close(f)
     print(f"Figure_{n}", "yazıldı", flush=True)
@@ -353,8 +353,33 @@ def sekil5():
     kaydet(f, 5)
 
 
-# ------------------------------------------------------------------------------------------------ 7: Ay
+# ------------------------------------------------------------------------------------------------ 7: puan Kapadokya'ya özgü mü
 def sekil7():
+    r, c = tablo("ozgulluk_besliler.csv"), js("ozgulluk.json")
+    f, e = plt.subplots(1, 2, figsize=(GEN, 2.5), gridspec_kw=dict(width_ratios=(1.5, 1)))
+    L = [("kapadokya", "Other places in Cappadocia", TURUNCU), ("dunya", "Dissected places\nelsewhere on Earth", MAVI), ("benzer", "The same, with similar\nslope, relief and depth", "#0c2f61")]
+    for x, k, b, o_, bas in ((e[0], "ortak_yuzde", np.arange(0, 101, 2.5), "ortak", "Tiles shared with the original list (%)"), (e[1], "auc", np.arange(.75, .8451, .0025), "auc", "AUC, valley against nearby valley-free tiles")):
+        for i, (h, t, renk) in enumerate(L):
+            q = np.array([float(s[k]) for s in r if s["havuz"] == h])
+            n, _ = np.histogram(q, b)
+            taban = 2 - i
+            x.stairs(taban + .64 * n / n.max(), b, baseline=taban, fill=True, color=renk, alpha=.55, lw=0)
+            x.plot([np.median(q)] * 2, [taban, taban + .70], color=YAZI, lw=1.2)
+            x.text(np.median(q), taban + .71, f"{np.median(q):.0f}%" if k == "ortak_yuzde" else f"{np.median(q):.2f}", ha="center", va="bottom", fontsize=7)
+        x.set(ylim=(0, 3.12), xlabel=bas, yticks=[2.25, 1.25, .25] if x is e[0] else [])
+        sade(x)
+    e[0].set_yticklabels([f"{t}\n({c[h]['besli']} sets)" for h, t, _ in L], linespacing=1.15)
+    e[0].set_xlim(0, 85), e[1].set_xlim(.76, .84)
+    for x, v, t, y in ((e[0], c["yalniz_ag_ortak"], "network\nlength alone", 2.98), (e[1], js("kiyas.json")["vadi_sinamasi"]["yontem"]["puan"]["auc"], "original\nscore", 2.98)):
+        x.axvline(v, color=SOLUK, lw=1.1, ls=(0, (3, 2)), zorder=.9)
+        x.text(v + (-1.2 if x is e[0] else .001), y, t, ha="right" if x is e[0] else "left", va="top", fontsize=6.8, color=SOLUK, linespacing=1.05)
+    harf(e[0], "(a)", -.36, .97), harf(e[1], "(b)", -.06, .97)
+    f.subplots_adjust(left=.19, right=.985, top=.955, bottom=.175, wspace=.12)
+    kaydet(f, 7)
+
+
+# ------------------------------------------------------------------------------------------------ 8: Ay
+def sekil8():
     import ay
     y = js("ay/ozet.json")["yayginlik"]
     ad = [("Mars vadili", "Mars, mapped valleys"), ("Ay oluk", "Moon, sinuous rilles"), ("Ay adlı", "Moon, named rilles and valleys"), ("Mars rastgele", "Mars, random"), ("Ay rastgele", "Moon, random")]
@@ -379,9 +404,9 @@ def sekil7():
         kabartma(x, z, i == 0)
         x.set_title(f"{t}, {b}" if len(t) < 12 else f"{t}: {b.split()[-1]}", fontsize=6.7, loc="left", pad=3)
     f.text(.004, .475, "(b)", fontsize=9, fontweight="bold", va="center")
-    kaydet(f, 7)
+    kaydet(f, 8)
 
 
 if __name__ == "__main__":
-    for n in sys.argv[1:] or "1234567":
+    for n in sys.argv[1:] or "12345678":
         globals()[f"sekil{n}"]()

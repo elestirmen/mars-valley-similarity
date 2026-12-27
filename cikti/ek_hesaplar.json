@@ -1,0 +1,468 @@
+{
+ "stereo_katman": [
+  {
+   "katman": "85+",
+   "mars": 1181,
+   "model_altinda": 67,
+   "ornek": 45,
+   "haritali": 18,
+   "ikisi": 40,
+   "yalniz_mesa": 4,
+   "yalniz_stereo": 1,
+   "hicbiri": 0
+  },
+  {
+   "katman": "80-85",
+   "mars": 5204,
+   "model_altinda": 238,
+   "ornek": 100,
+   "haritali": 30,
+   "ikisi": 81,
+   "yalniz_mesa": 17,
+   "yalniz_stereo": 1,
+   "hicbiri": 1
+  },
+  {
+   "katman": "eşik-80",
+   "mars": 21625,
+   "model_altinda": 1188,
+   "ornek": 170,
+   "haritali": 32,
+   "ikisi": 58,
+   "yalniz_mesa": 60,
+   "yalniz_stereo": 19,
+   "hicbiri": 33
+  },
+  {
+   "katman": "60-eşik",
+   "mars": 81438,
+   "model_altinda": 5011,
+   "ornek": 80,
+   "haritali": 2,
+   "ikisi": 0,
+   "yalniz_mesa": 1,
+   "yalniz_stereo": 7,
+   "hicbiri": 72
+  },
+  {
+   "katman": "45-60",
+   "mars": 225703,
+   "model_altinda": 14148,
+   "ornek": 60,
+   "haritali": 0,
+   "ikisi": 0,
+   "yalniz_mesa": 0,
+   "yalniz_stereo": 0,
+   "hicbiri": 60
+  },
+  {
+   "katman": "<45",
+   "mars": 1153784,
+   "model_altinda": 52739,
+   "ornek": 40,
+   "haritali": 0,
+   "ikisi": 0,
+   "yalniz_mesa": 0,
+   "yalniz_stereo": 0,
+   "hicbiri": 40
+  }
+ ],
+ "ay": {
+  "oluk": 28,
+  "kare": 249,
+  "gecen": 32,
+  "fark_yuzde": [
+   0.8
+  ],
+  "fark_aralik": [
+   -6.8,
+   12.0
+  ],
+  "oran": [
+   0.53
+  ],
+  "oran_aralik": [
+   0.26,
+   1.1
+  ],
+  "denenen_olculen": {
+   "oluk": [
+    293,
+    249
+   ],
+   "adli": [
+    123,
+    89
+   ],
+   "rastgele": [
+    300,
+    167
+   ]
+  }
+ },
+ "ust_paylar": {
+  "0.01": {
+   "kare": 40,
+   "puan": [
+    37.5
+   ],
+   "ag": [
+    28.0
+   ],
+   "fark": [
+    9.5
+   ],
+   "fark_aralik": [
+    -5.3,
+    27.2
+   ]
+  },
+  "0.02": {
+   "kare": 80,
+   "puan": [
+    40.0
+   ],
+   "ag": [
+    28.7
+   ],
+   "fark": [
+    11.3
+   ],
+   "fark_aralik": [
+    0.0,
+    22.2
+   ]
+  },
+  "0.05": {
+   "kare": 200,
+   "puan": [
+    27.5
+   ],
+   "ag": [
+    23.5
+   ],
+   "fark": [
+    4.0
+   ],
+   "fark_aralik": [
+    0.0,
+    8.9
+   ]
+  },
+  "0.1": {
+   "kare": 400,
+   "puan": [
+    20.2
+   ],
+   "ag": [
+    18.8
+   ],
+   "fark": [
+    1.5
+   ],
+   "fark_aralik": [
+    -1.0,
+    4.0
+   ]
+  }
+ },
+ "ag_tam_puan_kare": 50,
+ "hucre": 842,
+ "model_uyumu": {
+  "ilk100": {
+   "n": 100,
+   "rho": [
+    0.71
+   ],
+   "aralik": [
+    0.58,
+    0.81
+   ]
+  },
+  "haritali": {
+   "n": 20,
+   "rho": [
+    0.89
+   ],
+   "aralik": [
+    0.71,
+    0.96
+   ]
+  },
+  "haritasiz": {
+   "n": 20,
+   "rho": [
+    0.86
+   ],
+   "aralik": [
+    0.67,
+    0.96
+   ]
+  }
+ },
+ "puan_model_ilk100": {
+  "claude": {
+   "rho": [
+    0.02
+   ],
+   "aralik": [
+    -0.17,
+    0.22
+   ]
+  },
+  "codex": {
+   "rho": [
+    0.03
+   ],
+   "aralik": [
+    -0.16,
+    0.23
+   ]
+  }
+ },
+ "genlik": [
+  {
+   "dalga_m": 69.0,
+   "yer": 13,
+   "ceyrek": [
+    0.07,
+    0.08,
+    0.11
+   ],
+   "en_az_en_cok": [
+    0.06,
+    0.17
+   ],
+   "egri": [
+    0.13
+   ]
+  },
+  {
+   "dalga_m": 89.0,
+   "yer": 13,
+   "ceyrek": [
+    0.11,
+    0.14,
+    0.19
+   ],
+   "en_az_en_cok": [
+    0.1,
+    0.58
+   ],
+   "egri": [
+    0.16
+   ]
+  },
+  {
+   "dalga_m": 112.0,
+   "yer": 13,
+   "ceyrek": [
+    0.13,
+    0.16,
+    0.22
+   ],
+   "en_az_en_cok": [
+    0.06,
+    0.78
+   ],
+   "egri": [
+    0.19
+   ]
+  },
+  {
+   "dalga_m": 141.0,
+   "yer": 13,
+   "ceyrek": [
+    0.16,
+    0.2,
+    0.28
+   ],
+   "en_az_en_cok": [
+    0.09,
+    0.47
+   ],
+   "egri": [
+    0.22
+   ]
+  },
+  {
+   "dalga_m": 179.0,
+   "yer": 13,
+   "ceyrek": [
+    0.22,
+    0.27,
+    0.36
+   ],
+   "en_az_en_cok": [
+    0.11,
+    0.8
+   ],
+   "egri": [
+    0.26
+   ]
+  },
+  {
+   "dalga_m": 224.0,
+   "yer": 13,
+   "ceyrek": [
+    0.23,
+    0.37,
+    0.48
+   ],
+   "en_az_en_cok": [
+    0.13,
+    0.61
+   ],
+   "egri": [
+    0.31
+   ]
+  },
+  {
+   "dalga_m": 283.0,
+   "yer": 13,
+   "ceyrek": [
+    0.29,
+    0.38,
+    0.58
+   ],
+   "en_az_en_cok": [
+    0.15,
+    0.77
+   ],
+   "egri": [
+    0.36
+   ]
+  },
+  {
+   "dalga_m": 358.0,
+   "yer": 13,
+   "ceyrek": [
+    0.32,
+    0.42,
+    0.61
+   ],
+   "en_az_en_cok": [
+    0.19,
+    0.85
+   ],
+   "egri": [
+    0.41
+   ]
+  },
+  {
+   "dalga_m": 447.0,
+   "yer": 13,
+   "ceyrek": [
+    0.34,
+    0.46,
+    0.68
+   ],
+   "en_az_en_cok": [
+    0.24,
+    0.85
+   ],
+   "egri": [
+    0.46
+   ]
+  },
+  {
+   "dalga_m": 566.0,
+   "yer": 13,
+   "ceyrek": [
+    0.38,
+    0.58,
+    0.76
+   ],
+   "en_az_en_cok": [
+    0.23,
+    0.97
+   ],
+   "egri": [
+    0.52
+   ]
+  },
+  {
+   "dalga_m": 716.0,
+   "yer": 13,
+   "ceyrek": [
+    0.45,
+    0.56,
+    0.81
+   ],
+   "en_az_en_cok": [
+    0.25,
+    1.1
+   ],
+   "egri": [
+    0.57
+   ]
+  },
+  {
+   "dalga_m": 894.0,
+   "yer": 13,
+   "ceyrek": [
+    0.45,
+    0.52,
+    0.86
+   ],
+   "en_az_en_cok": [
+    0.33,
+    1.05
+   ],
+   "egri": [
+    0.62
+   ]
+  },
+  {
+   "dalga_m": 1140.0,
+   "yer": 13,
+   "ceyrek": [
+    0.52,
+    0.69,
+    0.87
+   ],
+   "en_az_en_cok": [
+    0.37,
+    1.13
+   ],
+   "egri": [
+    0.67
+   ]
+  }
+ ],
+ "genislik_derinlik": {
+  "Dünya": {
+   "yer": 5,
+   "ceyrek": [
+    11.1,
+    14.5,
+    19.6
+   ],
+   "en_az_en_cok": [
+    10.1,
+    24.0
+   ]
+  },
+  "Mars": {
+   "yer": 20,
+   "ceyrek": [
+    19.0,
+    22.2,
+    26.6
+   ],
+   "en_az_en_cok": [
+    11.5,
+    28.4
+   ]
+  }
+ },
+ "hafif_yumusatma": {
+  "liste_100_sira_bagintisi": 0.364,
+  "yeni_ilk100de_kalan": 20,
+  "liste_100_esigi_gecen": [
+   100,
+   100
+  ],
+  "ikisinde_de_gecen": 24166
+ }
+}

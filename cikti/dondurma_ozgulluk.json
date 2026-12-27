@@ -1,0 +1,21 @@
+{
+ "zaman": "2026-12-27T22:04:31",
+ "sha256": {
+  "ozgulluk_tanimi.md": "16eaee92a2d344fdc03d13b3bae4f6842e963c0901cfb16a7bff3072af18f184",
+  "kod/50_ozgulluk.py": "b5f6d0a0055a0d2990bd5c26973fb01e245f9f0c6590f4c9948072b73047b58a"
+ },
+ "degisiklik": [
+  {
+   "zaman": "2026-12-27T22:32:25",
+   "dosya": "kod/50_ozgulluk.py",
+   "eski": "67180c92ddfe4f537623144c7bcbce96d14324494eecaea2946b5b88b4ca5cc2",
+   "neden": "Sonuc goruldukten sonra yalniz denetim satiri duzeltildi (ozgulluk_tanimi.md, Degisiklik 1). Karar ve sayilar ayni: cikti/ozgulluk_ilk.json."
+  },
+  {
+   "zaman": "2026-12-27T22:32:25",
+   "dosya": "ozgulluk_tanimi.md",
+   "eski": "1d079f035fbc80c2771c09abbecd3c53c5714458959b60da3faefbbf13ce63f4",
+   "neden": "Degisiklik 1 notu sona eklendi. Yayim icin ifade duzeltmesi, butun sinamalardan sonra: calisma surecine ait sozler cikarildi. Kural, sayi ve tarih degismedi."
+  }
+ ]
+}

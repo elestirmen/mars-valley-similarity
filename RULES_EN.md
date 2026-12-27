@@ -1,6 +1,6 @@
 # Rules written before the tests (English summary)
 
-The original rules are in Turkish: `puan_tanimi.md` (score), `tarama_tanimi.md` (survey), `stereo_tanimi.md` (stereo check), `kiyas_tanimi.md` (comparison with simpler methods) and `ay_tanimi.md` (Moon). This file summarises them. Where the two differ, the Turkish files apply. No external preregistration service was used; the evidence that the rules came first is the time and the SHA-256 hashes in `cikti/dondurma_*.json`. The wording of the first two files was edited after the tests, as described in `README.md`.
+The original rules are in Turkish: `puan_tanimi.md` (score), `tarama_tanimi.md` (survey), `stereo_tanimi.md` (stereo check), `kiyas_tanimi.md` (comparison with simpler methods), `ozgulluk_tanimi.md` (other reference places) and `ay_tanimi.md` (Moon). This file summarises them. Where the two differ, the Turkish files apply. No external preregistration service was used; the evidence that the rules came first is the time and the SHA-256 hashes in `cikti/dondurma_*.json`. The wording of the first two files was edited after the tests, as described in `README.md`.
 
 ## Score (`puan_tanimi.md`)
 
@@ -49,6 +49,18 @@ Written on 25 December 2026, before any result of the comparison was seen. The s
 - No result of the comparison changes the score, the thresholds or the ranking.
 
 The rules mention ratings by people that would replace those of the models. This was planned but not carried out; no human ratings were collected.
+
+## Other reference places (`ozgulluk_tanimi.md`)
+
+Written on 27 December 2026, after the results of all other tests were known and before any result of this one was seen.
+
+- **Question.** If five other places replace the five Cappadocian valleys, are other tiles selected on Mars, and do places elsewhere on Earth change the selection more than other places in Cappadocia do?
+- **Places.** Random points on land between 60°S and 60°N outside central Anatolia (first 500 with a Copernicus tile) and in a box around the reference valleys (38.15-38.85°N, 34.20-35.20°E; 120 points, continued to at most 400 until at least 8 places remain). Measured like the references, median of five windows. A place is kept if its valley network is at least 29.8 km long, the shortest of the five references. Places in Cappadocia lie at least 8.4 km from the references and from each other. A subgroup of the places elsewhere has slope, relief and valley depth close to those of the references.
+- **Calculation.** 500 random sets of five from each group (all sets if there are fewer). Each set replaces the five valleys, and the 28,010 tiles with the highest scores are selected. The result is the share of these tiles that are also on the original list.
+- **Decision.** *p* is the share of the sets from elsewhere that reach the median of the Cappadocian sets. At most 0.05: the list depends on the references being Cappadocian. Up to 0.25: weakly. Above 0.25: the score is not specific to Cappadocia, and the main claim of the study is narrowed.
+- Tiles that the survey had not measured in full receive an upper limit of their score; if more than 5% of the selection of the median set could come from them, they are measured before the decision.
+
+After the result was seen, one line of a check in the script was corrected; the decision and all numbers stayed the same.
 
 ## Moon (`ay_tanimi.md`)
 

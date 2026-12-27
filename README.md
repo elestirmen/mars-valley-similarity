@@ -2,7 +2,9 @@
 
 Code, rules, samples, ratings and results for the study "How far can a terrain similarity score be trusted? A search of Mars for valleys resembling those of Cappadocia, Türkiye" by Ahmet Ertuğrul Arık (Cappadocia University, [ORCID 0000-0002-7952-4311](https://orcid.org/0000-0002-7952-4311)). The manuscript has not been published yet.
 
-A score built from ten terrain measures compares tiles 8.4 km wide with five valleys in Cappadocia (Göreme, Damsa, Karlık, Soğanlı, Ihlara). It was applied to 1,802,500 tiles between 60°S and 60°N on Mars, tested against mapped valleys, stereo elevations and simpler methods, compared with the ratings of two vision-language models, and applied to the Moon.
+A score built from ten terrain measures compares tiles 8.4 km wide with five valleys in Cappadocia (Göreme, Damsa, Karlık, Soğanlı, Ihlara). It was applied to 1,802,500 tiles between 60°S and 60°N on Mars, tested against mapped valleys, stereo elevations and simpler methods, compared with the ratings of two vision-language models, repeated with other places on Earth as references, and applied to the Moon.
+
+Version 1.1 adds the test with other reference places (`ozgulluk_tanimi.md`, `kod/50_ozgulluk.py`), some additional numbers, Supplementary Tables S7-S10 and Figure S1. Nothing in version 1.0 has changed except the scripts for the figures and supplementary tables.
 
 File names, code comments and the original rules are in Turkish. The tables below give their meaning, and [RULES_EN.md](RULES_EN.md) summarises the rules in English.
 
@@ -46,6 +48,8 @@ All files are in `cikti`.
 | Stereo scores of ranked sites | `tarama_stereo.csv` (first version, with an error at the model edges), `tarama_stereo_duzeltilmis.csv` (corrected) | `stereo_tanimi.md` | |
 | Simpler methods | `kiyas.json`, `kiyas_kareler.csv` | `kiyas_tanimi.md` | `dondurma_kiyas.json` |
 | Less smoothing of the terrestrial data | `hafif_yumusatma.json` (added after the results were seen) | | |
+| Other reference places: is the score specific to Cappadocia? | `ozgulluk.json`, `ozgulluk_besliler.csv` (every set of five), `ozgulluk_havuz.csv` (the places); places as measured in `veri/ozgulluk/havuz.json`; `ozgulluk_ilk.json` (first output, before one line of a check was corrected) | `ozgulluk_tanimi.md` | `dondurma_ozgulluk.json` |
+| Additional numbers | `ek_hesaplar.json` (counts of the stereo check by stratum, interval of the lunar contrast, agreement of the two models within groups, and others; added after the results were seen), `ornek_T093.json` (worked example) | | |
 | Moon | `ay/ozet.json`, `ay/olcumler.csv`, `ay/siralama.csv`, `ay/kaguya.csv`, `ay/kor.*` | `ay_tanimi.md` | `dondurma_ay.json` |
 
 In `kor_benzerlik*`, `claude` is Claude Opus 5.6 (Anthropic) and `codex` is GPT-6.3-astra (OpenAI), run through Codex. `arsiv/v1` and `arsiv/v2` hold the rules, code and results of the first two versions of the score.
@@ -66,7 +70,9 @@ The hash files record SHA-256 values with line endings converted to LF. Under `d
 | `31_`, `32_`, `ay.py` | Moon |
 | `35_`, `36_`, `38_`, `39_` | Stereo check |
 | `40_`, `42_` | Simpler methods; less smoothing |
-| `45_`, `46_` | Figures and supplementary tables of the article |
+| `50_` | Test with other reference places |
+| `51_`, `53_` | Additional numbers; worked example |
+| `45_`, `46_`, `52_` | Figures, supplementary tables and Figure S1 of the article |
 
 ## Reproducing the results
 
@@ -80,11 +86,13 @@ python -X utf8 kod/25_tarama_denetimi.py --sonuc cikti/tarama_kor_yanit.json
 python -X utf8 kod/35_stereo_genis.py --olc
 python -X utf8 kod/35_stereo_genis.py --ozet
 python -X utf8 kod/40_kiyas.py --sonuc
+python -X utf8 kod/50_ozgulluk.py --sonuc
+python -X utf8 kod/51_ek_hesaplar.py
 python -X utf8 kod/46_makale_tablolari.py
-python -X utf8 kod/45_makale_sekilleri.py 2 3 5
+python -X utf8 kod/45_makale_sekilleri.py 2 3 5 7
 ```
 
-These commands run on the files in this repository, without network access. `olcum_onbellegi.zip` holds the terrain measures of the test tiles, so no elevations are needed. The first five commands rewrite the stored results with identical values; the last two write the supplementary tables and Figures 2, 3 and 5 to `cikti_makale`. The analyses were run with Python 3.12 on Windows.
+These commands run on the files in this repository, without network access. `olcum_onbellegi.zip` holds the terrain measures of the test tiles, so no elevations are needed. The first seven commands rewrite the stored results with identical values; the last two write the supplementary tables and Figures 2, 3, 5 and 7 to `cikti_makale`. The analyses were run with Python 3.12 on Windows.
 
 `kod/12_sinav_v3.py` (test of version 3) also needs two public files: [tileList.txt](https://copernicus-dem-30m.s3.amazonaws.com/tileList.txt) in `veri`, and the shapefile from https://doi.org/10.5281/zenodo.1051038 in `veri/alemanno2018`, renamed to `vadiler.shp`, `.shx`, `.dbf` and `.prj`. `kod/11_gelistirme_v3.py` needs the same files and overwrites `cikti/puan_parametreleri.json` with trial weights; restore that file afterwards.
 
@@ -92,11 +100,11 @@ The other scripts read elevations from public servers. The survey itself (`taram
 
 ## Words used in names and columns
 
-*ad* name, *aday* candidate, *aralık* spacing, *ay* Moon, *benzer* / *benzemez* similar / dissimilar, *boylam* longitude, *dallanma* branching, *derinlik* depth, *dondurma* record of hashes, *dünya* Earth, *eğim* slope, *enlem* latitude, *eşik* threshold, *geçen* above the threshold, *göz* reader, *güçlü* strong, *haritalı* with mapped valleys, *kaba* coarse (72 m), *kare* tile, *katman* stratum, *kaydırma* shifted windows, *kıyas* comparison, *kör* blind, *krater* crater, *küme* group, *oluk* rille, *ortanca* median, *örnek* sample, *özet* summary, *pencere* window, *plato* plateau, *puan* score, *sınav* test, *sıra* rank, *tanım* definition, *tarama* survey, *vadi* valley, *vadi ağı* valley network, *vadili* / *vadisiz* with / without mapped valleys, *yanıt* answer, *yer* site, *yoğunluk* density.
+*ad* name, *aday* candidate, *aralık* spacing, *ay* Moon, *benzer* / *benzemez* similar / dissimilar, *boylam* longitude, *dallanma* branching, *derinlik* depth, *dondurma* record of hashes, *dünya* Earth, *eğim* slope, *enlem* latitude, *eşik* threshold, *geçen* above the threshold, *göz* reader, *güçlü* strong, *haritalı* with mapped valleys, *havuz* pool, *beşli* set of five, *kaba* coarse (72 m), *kare* tile, *katman* stratum, *kaydırma* shifted windows, *kıyas* comparison, *kör* blind, *krater* crater, *küme* group, *oluk* rille, *ortanca* median, *örnek* sample, *özet* summary, *pencere* window, *plato* plateau, *puan* score, *sınav* test, *sıra* rank, *tanım* definition, *tarama* survey, *vadi* valley, *vadi ağı* valley network, *vadili* / *vadisiz* with / without mapped valleys, *yanıt* answer, *yer* site, *yoğunluk* density.
 
 ## Limits
 
-A high score means that the measured terrain resembles one of the five valleys. It does not show how a valley formed, and the order within the list of 100 sites carries no meaning. No geomorphologist has examined the sites. The person who designed the score also set the rules of the tests. The elevations used for the survey are estimates of a neural network; stereo elevations confirmed 54-60% of the tiles above the threshold. A single site should be checked against a stereo model before use.
+A high score means that the measured terrain resembles one of the five valleys. The score is not specific to Cappadocia: other dissected places on Earth, used as references, select much the same tiles. It does not show how a valley formed, and fine differences in the order of the 100 sites are not reliable. No geomorphologist has examined the sites. The person who designed the score also set the rules of the tests. The elevations used for the survey are estimates of a neural network; stereo elevations confirmed 54-60% of the tiles above the threshold. A single site should be checked against a stereo model before use.
 
 ## Licence
 

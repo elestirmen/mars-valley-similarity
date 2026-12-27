@@ -86,7 +86,7 @@ def s2():
     sayfa("Table S2", "Table S2. Ranked Mars sites: 100 with mapped valleys (T) and 20 without (N).",
           ["Site", "Group", "Rank", "Latitude (°N)", "Longitude (°E)", "Nearest IAU name (distance)", "Score, median of five windows", "Lowest of five windows", "Closest reference valley", "Largest valley network (km)", "Median valley depth (m)",
            "Valley spacing (m)", "Median slope (°)", "Mapped valley length (km)", "Mapped class and age (Alemanno et al., 2018)", "Claude Opus 5.6 rating (0-10)", "GPT-6.3-astra rating (0-10)", "In the upper quarter of both ratings", "Score from stereo elevations", "In ground added by the crater-rule change"], r,
-          ["Sites are at least 40 km apart. The order within the list carries no meaning (Section 4). Rated sites are the 100 mapped ones. Where two stereo models exist, the mean score is given.",
+          ["Sites are at least 40 km apart. Fine differences in the order within the list are not reliable (Section 4.2). Rated sites are the 100 mapped ones. Where two stereo models exist, the mean score is given.",
            "Distances to the nearest IAU name are measured to the centre point given in the gazetteer; a long valley may pass closer.",
            "Ages: Er., early; Mid, middle; E-M, early to middle; Noac., Noachian; Hesp., Hesperian; as written in the source database."])
 
@@ -147,6 +147,55 @@ def s6():
            "The AUC compares 1000 valley tiles with 1000 nearby valley-free tiles, drawn by the rule of the version 4 test but from the whole survey, so its value differs from the one in Table 2."])
 
 
+# ------------------------------------------------------------------------------------------------ S7: stereo sınamasının sayımı
+def s7():
+    ad = {"85+": "85 and above", "80-85": "80-85", "eşik-80": "72.2-80", "60-eşik": "60-72.2", "45-60": "45-60", "<45": "below 45"}
+    r = [[ad[t["katman"]], t["mars"], t["model_altinda"], t["ornek"], t["haritali"], t["ikisi"], t["yalniz_mesa"], t["yalniz_stereo"], t["hicbiri"]] for t in js("ek_hesaplar.json")["stereo_katman"]]
+    sayfa("Table S7", "Table S7. The stereo check by stratum of the survey score: tiles above the strong threshold (73.1) at 36 m in MESA and in stereo.",
+          ["Survey score (72 m)", "Tiles on Mars", "Of these, under a usable stereo model", "Tiles in the sample", "Of these, with mapped valleys", "Above in MESA and stereo", "Above in MESA only", "Above in stereo only", "Above in neither"], r,
+          ["The first three strata hold the tiles above the survey threshold of 72.2. The main estimate uses these strata only: the sum over strata of (tiles on Mars) x (above in both) / (sample), divided by the same sum for (above in MESA), which gives 59.5%.",
+           "With (above in stereo) in the numerator and all sampled tiles in the denominator the share for the survey is 54.0%. Intervals are drawn from Beta distributions for each stratum.",
+           "Weighting corrects for the uneven sampling of the strata. It does not correct for differences between ground with and without stereo models."])
+
+
+# ------------------------------------------------------------------------------------------------ S8: özgüllük
+def s8():
+    c, r = js("ozgulluk.json"), []
+    for k, t in (("kapadokya", "Other places in Cappadocia"), ("dunya", "Dissected places elsewhere on Earth"), ("benzer", "The same, with similar slope, relief and valley depth")):
+        y = c[k]
+        r.append([t, y["yer"], y["besli"], y["ortak"][2], y["ortak"][0], y["ortak"][4], y.get("p", ""), y["ortak_haritali"][2], y["ortak_haritali"][0], y["ortak_haritali"][4], y["auc"][2], y["auc"][0], y["auc"][4]])
+    r.append(["Selection by network length alone", "", "", c["yalniz_ag_ortak"], "", "", "", c["yalniz_ag_ortak_haritali"], "", "", js("kiyas.json")["vadi_sinamasi"]["yontem"]["yalnız vadi ağı"]["auc"], "", ""])
+    n = len(r)
+    ad = {"egim_p50": "Median slope (°)", "egim_p90": "Steep slope (°)", "yerel_fark": "Local relief (m)", "vadi_derinlik": "Valley depth (m)", "vadi_agi": "Network length (km)"}
+    r += [[""] * 13, ["Places in the pools", "Latitude (°N)", "Longitude (°E)", *ad.values(), "In the similar group", "", "", "", ""]]
+    r += [["Cappadocia" if t["havuz"] == "kapadokya" else "elsewhere", f(t["enlem"], 4), dogu(t["boylam"]), *(f(t[k], 1) for k in ad), {"True": "yes", "False": "no"}.get(t["benzer"], ""), "", "", "", ""] for t in oku("ozgulluk_havuz.csv")]
+    sayfa("Table S8", "Table S8. Is the score specific to Cappadocia? Five other places in the role of the five reference valleys.",
+          ["Source of the five places", "Places", "Sets of five", "Tiles shared with the original list of 28,010, median (%)", "2.5th percentile", "97.5th percentile", "Share of sets reaching the median of the Cappadocian sets", "Mapped tiles shared (first 9742 of 48,507), median (%)", "2.5th percentile", "97.5th percentile", "AUC, valley test, median", "2.5th percentile", "97.5th percentile"], r,
+          ["Rule set before the result: the score is specific if the share in the seventh column is at most 0.05 for places elsewhere on Earth, weakly specific up to 0.25, and not specific above it.",
+           "Similar group: median slope, steep slope, local relief and valley depth between the lowest reference value divided by 1.25 and the highest multiplied by 1.25.",
+           "Tiles that the survey had not measured in full could enter the lists of some sets with steep terrain. If all of them did, the share in the seventh column would be 0.27 for places elsewhere on Earth and 0.72 for the similar group."])
+
+
+# ------------------------------------------------------------------------------------------------ S9: ayrıntı eşitlemesi
+def s9():
+    r = [[t["dalga_m"], t["ceyrek"][1], t["ceyrek"][0], t["ceyrek"][2], *t["en_az_en_cok"], t["egri"][0]] for t in js("ek_hesaplar.json")["genlik"]]
+    sayfa("Table S9", "Table S9. Amplitude of relief in MESA relative to HiRISE stereo models at 13 places, and the fitted curve (Eq. 1).",
+          ["Wavelength (m)", "Median ratio", "25th percentile", "75th percentile", "Lowest", "Highest", "Eq. (1)"], r,
+          ["The ratio is the square root of the ratio of spectral power in bands of wavelength. The curve was fitted to the medians by least squares. The same procedure with CTX stereo models gave L0 = 290 m and p = 1.75."])
+
+
+# ------------------------------------------------------------------------------------------------ S10: işlenmiş örnek
+def s10():
+    c = js("ornek_T093.json")
+    ad = dict(zip(c["olcut"], ["Median slope (°)", "Steep slope (°)", "Local relief (m)", "Valley depth (m)", "Valley spacing (m)", "Valley density (km/km²)", "Plateau share", "Position of flat ground", "Alignment index", "Network length (km)"]))
+    r = [[ad[k], round(c["ham"][k], 3), round(x, 3), round(b, 3), round(s, 3), round(g, 3), w, round(w * g * g, 4)] for k, x, b, s, g, w in zip(c["olcut"], c["x"], c["basvuru"], c["olcek"], c["d"], [round(a, 3) for a in c["agirlik"]])]
+    r.append(["Sum of the last column", "", "", "", "", "", "", round(sum(a * g * g for a, g in zip(c["agirlik"], c["d"])), 4)])
+    sayfa("Table S10", "Table S10. Worked example: the central window of site T093 against Ihlara.",
+          ["Measure", "Value", "Transformed", "Reference, transformed", "Scale", "Difference d", "Weight w", "w d²"], r,
+          [f"Score = 100 exp(-sqrt(sum)) = {c['puan']:.1f}. Scores against the other references: " + ", ".join(f"{k} {v:.1f}" for k, v in c["vadiler"].items() if k != "Ihlara") + ". The network of T093 is longer than that of Ihlara, so its difference is set to zero.",
+           "The median of the five windows is the score in Table 3."])
+
+
 # ------------------------------------------------------------------------------------------------ Text S1
 def metin1():
     s = W.create_sheet("Text S1")
@@ -161,7 +210,7 @@ def metin1():
 
 s1(), s2(), s3(), s4()
 print("Ay", s5())
-s6(), metin1()
+s6(), s7(), s8(), s9(), s10(), metin1()
 HEDEF.parent.mkdir(parents=True, exist_ok=True)
 W.properties.creator = "Ahmet Ertuğrul Arık"
 W.properties.title = "Supplementary Tables"

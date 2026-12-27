@@ -1,6 +1,7 @@
 {
  "title": "A search of Mars for valleys resembling those of Cappadocia: code, rules, tile scores, samples, ratings and results",
  "upload_type": "dataset",
+ "version": "1.1",
  "access_right": "open",
  "license": "cc-by-sa-4.0",
  "language": "eng",
@@ -11,7 +12,7 @@
    "orcid": "0000-0002-7952-4311"
   }
  ],
- "description": "<p>Materials for the study \"How far can a terrain similarity score be trusted? A search of Mars for valleys resembling those of Cappadocia, Türkiye\". They include the similarity scores of 1,802,500 tiles between 60°S and 60°N on Mars, the ranked sites, the samples, ratings and results of the tests, the lunar comparison, the rules written before each test, and the code.</p><p>Data, rules and results are licensed under CC BY-SA 4.0 and the code under the MIT License; see LICENSE, LICENSE-DATA.md and README.md.</p>",
+ "description": "<p>Materials for the study \"How far can a terrain similarity score be trusted? A search of Mars for valleys resembling those of Cappadocia, Türkiye\". They include the similarity scores of 1,802,500 tiles between 60°S and 60°N on Mars, the ranked sites, the samples, ratings and results of the tests, the test with other places on Earth as references, the lunar comparison, the rules written before each test, and the code.</p><p>Data, rules and results are licensed under CC BY-SA 4.0 and the code under the MIT License; see LICENSE, LICENSE-DATA.md and README.md.</p>",
  "keywords": [
   "Mars",
   "terrestrial analogues",
