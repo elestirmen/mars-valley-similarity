@@ -130,22 +130,22 @@ DUNYA_AD = {"Konya Ovası": "Konya Plain, Türkiye", "Büyük Kanyon": "Grand Ca
             "Hasandağı yamacı": "Mount Hasan flank, Türkiye", "Borkou yardangları (Çad)": "Borkou yardangs, Chad", "Norchia, Tuscia tüf vadileri (İtalya)": "Norchia, Italy",
             "Frig Vadisi, Ayazini": "Phrygian Valley, Türkiye", "Gülşehir": "Gülşehir, Türkiye", "Qaidam yardangları (Çin)": "Qaidam yardangs, China", "Rub al Khali kumulları": "Rub' al Khali dunes",
             "Kaçkar Dağları": "Kaçkar Mountains, Türkiye", "Süphan Dağı": "Mount Süphan, Türkiye", "Pitigliano, Tuscia (İtalya)": "Pitigliano, Italy", "Bolkar Dağları": "Bolkar Mountains, Türkiye",
-            "Namib kumulları": "Namib dunes, Namibia"}
+            "Namib kumulları": "Namib dunes, Namibia", "Bandelier": "Bandelier, USA", "Çat vadisi (Nevşehir batısı)": "Çat Valley, Türkiye"}
 
 
 def dunya_listesi():
-    """(grup, ad, puan): başvuru vadileri öbür dördüne göre, benzemesi ve benzememesi beklenen yerler. Beklentisi 'ara' olan iki yer sınavda kullanılmadı."""
+    """(grup, ad, puan): başvuru vadileri öbür dördüne göre, benzemesi ve benzememesi beklenen yerler, sınavda kullanılmayan iki ara yer ('ara')."""
     d = js("kapadokya_sinavi.json")
     L = [("ref", a, p) for a, p in d["disarida"].items()]
-    L += [("benzer" if y["beklenti"] == "yüksek" else "benzemez", DUNYA_AD[a], y["ortanca"]) for a, y in d["yer"].items() if y["beklenti"] != "ara"]
+    L += [({"yüksek": "benzer", "ara": "ara"}.get(y["beklenti"], "benzemez"), DUNYA_AD[a], y["ortanca"]) for a, y in d["yer"].items()]
     return d, L
 
 
 def sekil2():
     d, L = dunya_listesi()
-    f, x = plt.subplots(figsize=(140 / 25.4, 4.35))
+    f, x = plt.subplots(figsize=(140 / 25.4, 4.75))
     y, orta = 0, []
-    for g, r, m, t in (("ref", YAZI, "D", "Reference valleys\n(against the other four)"), ("benzer", MAVI, "o", "Tuff valleys,\nexpected similar"), ("benzemez", TURUNCU, "s", "Other terrain,\nexpected dissimilar")):
+    for g, r, m, t in (("ref", YAZI, "D", "Reference valleys\n(against the other four)"), ("benzer", MAVI, "o", "Tuff valleys,\nexpected similar"), ("ara", GRI, "^", "Tuff terrain,\nset aside beforehand"), ("benzemez", TURUNCU, "s", "Other terrain,\nexpected dissimilar")):
         S = sorted([k for k in L if k[0] == g], key=lambda k: -k[2])
         b = y
         for _, ad, p in S:

@@ -6,6 +6,8 @@ A score built from ten terrain measures compares tiles 8.4 km wide with five val
 
 Version 1.1 adds the test with other reference places (`ozgulluk_tanimi.md`, `kod/50_ozgulluk.py`), some additional numbers, Supplementary Tables S7-S10 and Figure S1. Nothing in version 1.0 has changed except the scripts for the figures and supplementary tables.
 
+Version 1.2 adds further checks of the stored results (`kod/54_additional_checks.py`) and renews the scripts for Figure 2 and the supplementary tables. The scores, samples and results of the earlier versions are unchanged.
+
 File names, code comments and the original rules are in Turkish. The tables below give their meaning, and [RULES_EN.md](RULES_EN.md) summarises the rules in English.
 
 ## Scores of all tiles
@@ -50,6 +52,7 @@ All files are in `cikti`.
 | Less smoothing of the terrestrial data | `hafif_yumusatma.json` (added after the results were seen) | | |
 | Other reference places: is the score specific to Cappadocia? | `ozgulluk.json`, `ozgulluk_besliler.csv` (every set of five), `ozgulluk_havuz.csv` (the places); places as measured in `veri/ozgulluk/havuz.json`; `ozgulluk_ilk.json` (first output, before one line of a check was corrected) | `ozgulluk_tanimi.md` | `dondurma_ozgulluk.json` |
 | Additional numbers | `ek_hesaplar.json` (counts of the stereo check by stratum, interval of the lunar contrast, agreement of the two models within groups, and others; added after the results were seen), `ornek_T093.json` (worked example) | | |
+| Additional checks | `additional_checks.json` (reference places with the same valley depth or with one place left out, stereo check weighted by the presence of mapped valleys, lunar rilles by slope, network length without a cap, ratings of each model, share north of 20°N; added after the results were seen) | | |
 | Moon | `ay/ozet.json`, `ay/olcumler.csv`, `ay/siralama.csv`, `ay/kaguya.csv`, `ay/kor.*` | `ay_tanimi.md` | `dondurma_ay.json` |
 
 In `kor_benzerlik*`, `claude` is Claude Opus 5.6 (Anthropic) and `codex` is GPT-6.3-astra (OpenAI), run through Codex. `arsiv/v1` and `arsiv/v2` hold the rules, code and results of the first two versions of the score.
@@ -71,7 +74,7 @@ The hash files record SHA-256 values with line endings converted to LF. Under `d
 | `35_`, `36_`, `38_`, `39_` | Stereo check |
 | `40_`, `42_` | Simpler methods; less smoothing |
 | `50_` | Test with other reference places |
-| `51_`, `53_` | Additional numbers; worked example |
+| `51_`, `53_`, `54_` | Additional numbers; worked example; additional checks |
 | `45_`, `46_`, `52_` | Figures, supplementary tables and Figure S1 of the article |
 
 ## Reproducing the results
@@ -88,11 +91,12 @@ python -X utf8 kod/35_stereo_genis.py --ozet
 python -X utf8 kod/40_kiyas.py --sonuc
 python -X utf8 kod/50_ozgulluk.py --sonuc
 python -X utf8 kod/51_ek_hesaplar.py
+python -X utf8 kod/54_additional_checks.py
 python -X utf8 kod/46_makale_tablolari.py
 python -X utf8 kod/45_makale_sekilleri.py 2 3 5 7
 ```
 
-These commands run on the files in this repository, without network access. `olcum_onbellegi.zip` holds the terrain measures of the test tiles, so no elevations are needed. The first seven commands rewrite the stored results with identical values; the last two write the supplementary tables and Figures 2, 3, 5 and 7 to `cikti_makale`. The analyses were run with Python 3.12 on Windows.
+These commands run on the files in this repository, without network access. `olcum_onbellegi.zip` holds the terrain measures of the test tiles, so no elevations are needed. The first eight commands rewrite the stored results with identical values; the last two write the supplementary tables and Figures 2, 3, 5 and 7 to `cikti_makale`. The analyses were run with Python 3.12 on Windows.
 
 `kod/12_sinav_v3.py` (test of version 3) also needs two public files: [tileList.txt](https://copernicus-dem-30m.s3.amazonaws.com/tileList.txt) in `veri`, and the shapefile from https://doi.org/10.5281/zenodo.1051038 in `veri/alemanno2018`, renamed to `vadiler.shp`, `.shx`, `.dbf` and `.prj`. `kod/11_gelistirme_v3.py` needs the same files and overwrites `cikti/puan_parametreleri.json` with trial weights; restore that file afterwards.
 

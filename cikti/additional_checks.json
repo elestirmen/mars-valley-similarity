@@ -1,0 +1,147 @@
+{
+ "specificity": {
+  "leave_one_out_median": [
+   45.4,
+   50.8
+  ],
+  "leave_one_out_share": [
+   30.2,
+   42.4
+  ],
+  "cappadocian_pool_depth_m": [
+   17.1,
+   30.4
+  ],
+  "found_again_near_goreme": 70.0,
+  "found_again_near_other_four": 32.0,
+  "same_depth": {
+   "places": 19,
+   "sets": 300,
+   "shared_median": 45.4,
+   "shared_95": [
+    18.4,
+    64.8
+   ],
+   "share_reaching": 46.0
+  },
+  "same_depth_and_slope": {
+   "places": 15,
+   "sets": 300,
+   "shared_median": 57.9,
+   "shared_95": [
+    37.5,
+    70.0
+   ],
+   "share_reaching": 89.3
+  }
+ },
+ "stereo": {
+  "passing_at_72m": {
+   "yuzde": 57.5,
+   "aralik": [
+    51.2,
+    63.1
+   ],
+   "n": 315,
+   "gecen": 200
+  },
+  "passing_at_36m": {
+   "yuzde": 62.4,
+   "aralik": [
+    55.1,
+    68.4
+   ],
+   "n": 260,
+   "gecen": 179
+  },
+  "mapped_share_sample": 21.8,
+  "mapped_share_survey": 34.8,
+  "only_mesa": {
+   "tiles": 81,
+   "network_mesa": 24.0,
+   "network_stereo": 13.9,
+   "on_mars": 9640
+  },
+  "only_stereo": {
+   "tiles": 21,
+   "network_mesa": 16.2,
+   "network_stereo": 20.9,
+   "on_mars": 9621
+  }
+ },
+ "moon": {
+  "rilles": 28,
+  "rilles_with_a_passing_tile": 16,
+  "two_longest": {
+   "rilles": [
+    "85",
+    "45"
+   ],
+   "tiles": 93,
+   "passing": 1
+  },
+  "equal_weight_per_rille": 18.5,
+  "by_median_slope": [
+   {
+    "slope": [
+     0,
+     1
+    ],
+    "tiles": 105,
+    "passing": 0
+   },
+   {
+    "slope": [
+     1,
+     2
+    ],
+    "tiles": 51,
+    "passing": 7
+   },
+   {
+    "slope": [
+     2,
+     4
+    ],
+    "tiles": 48,
+    "passing": 11
+   },
+   {
+    "slope": [
+     4,
+     90
+    ],
+    "tiles": 45,
+    "passing": 14
+   }
+  ],
+  "network_km_of_passing": 23.7,
+  "mars_2000_valley_tiles_passing": 20.4
+ },
+ "uncapped_network_length": {
+  "auc": 0.819,
+  "mapped_among_first_80": 28.7
+ },
+ "ratings_40_random": {
+  "claude": {
+   "tiles": 40,
+   "rho": 0.59,
+   "interval": [
+    0.34,
+    0.78
+   ]
+  },
+  "codex": {
+   "tiles": 40,
+   "rho": 0.53,
+   "interval": [
+    0.25,
+    0.73
+   ]
+  }
+ },
+ "north_of_20N": {
+  "passing_percent": 13.0,
+  "passing_with_map_percent": 2.4
+ }
+}
